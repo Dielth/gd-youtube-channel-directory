@@ -19,6 +19,7 @@
     'Stivenelvro',
     'StivenelvroClips',
     'StivenelvroPlus',
+    'StevenVroGD',
     'Just a GD player',
     'Zylenox'
   ];
