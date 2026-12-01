@@ -1,6 +1,6 @@
 # Directorio de Canales de YouTube - Geometry Dash
 
-> 🇬🇧 **Read this in English:** [README.md](README.md).
+> **Read this in English:** [README.md](README.md).
 
 Aplicación web de una sola página (SPA) que muestra un directorio de canales de YouTube relacionados con Geometry Dash, con funcionalidades de búsqueda, paginación y cambio de tema.
 
@@ -14,7 +14,26 @@ Este directorio es una **lista basada en estadísticas**, no un ranking de quié
 - **Algunos creadores son polémicos en la comunidad** (casos de conocimiento público). Por eso el directorio incluye un interruptor de **BLACK LIST** (ver las preguntas frecuentes más abajo). Viene **activado por defecto**.
 - Los datos y avatares de los canales pertenecen a sus respectivos creadores.
 
-## 🎯 Características Principales
+## Índice
+
+- [Aviso](#-aviso)
+- [Características Principales](#características-principales)
+- [Estructura del Proyecto](#-estructura-del-proyecto)
+- [Tecnologías Utilizadas](#tecnologías-utilizadas)
+- [Instalación y Ejecución](#instalación-y-ejecución)
+- [Funcionalidades Detalladas](#funcionalidades-detalladas)
+- [Variables CSS](#variables-css)
+- [Datos de los Canales](#datos-de-los-canales)
+- [Personalización](#personalización)
+- [Notas Importantes](#notas-importantes)
+- [Uso](#uso)
+- [Preguntas frecuentes](#-preguntas-frecuentes)
+- [Licencia](#licencia)
+- [Desarrollo](#desarrollo)
+- [Ampliaciones (idioma, Black List, exportación, tema personalizado)](#ampliaciones-idioma-black-list-exportación-tema-personalizado)
+- [Scripts de ayuda (`tools/`)](#scripts-de-ayuda-tools)
+
+## Características Principales
 
 - **Directorio de canales**: Listado completo de canales de YouTube de Geometry Dash con información detallada
 - **Búsqueda en tiempo real**: Filtrado por nombre del canal (el país tiene su propio filtro)
@@ -64,21 +83,21 @@ Proyecto-GD-YoutubeStats/
 └── README-SPANISH.md         # Documentación del proyecto (español)
 ```
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 - **HTML5**: Estructura semántica
 - **CSS3**: Variables CSS, Grid, Flexbox, transiciones
 - **JavaScript Vanilla**: Sin frameworks ni librerías externas
 - **Fuentes Web**: Neon.woff2 y Minsk-regular.woff
 
-## 🚀 Instalación y Ejecución
+## Instalación y Ejecución
 
 1. **Clonar o descargar el proyecto**
 2. **Abrir `index.html`** en un navegador web moderno
    - No requiere servidor local (funciona con protocolo file://)
    - Compatible con Chrome, Firefox, Safari, Edge
 
-## 📋 Funcionalidades Detalladas
+## Funcionalidades Detalladas
 
 ### 1. Sistema de Búsqueda
 - Filtrado en tiempo real por nombre del canal
@@ -114,7 +133,7 @@ Proyecto-GD-YoutubeStats/
 - **Header fijo**: Navegación siempre visible
 - **Botón scroll-to-top**: Aparece al hacer scroll hacia abajo
 
-## 🎨 Variables CSS
+## Variables CSS
 
 El proyecto utiliza variables CSS para facilitar el cambio de temas:
 
@@ -136,7 +155,7 @@ html[data-theme="dark"] {
 }
 ```
 
-## 📊 Datos de los Canales
+## Datos de los Canales
 
 Cada canal contiene la siguiente información:
 - `nombreCanal`: Nombre del canal de YouTube
@@ -145,7 +164,7 @@ Cada canal contiene la siguiente información:
 - `origen`: País de origen
 - `link`: Enlace directo al canal
 
-## 🔧 Personalización
+## Personalización
 
 ### Cambiar tamaño de avatares
 En `styles.css`, modificar:
@@ -165,7 +184,7 @@ const ITEMS_PER_PAGE = 100; // Cambiar este valor
 ### Modificar colores del tema
 En `styles.css`, ajustar las variables CSS en `:root` y `html[data-theme="dark"]`
 
-## 📝 Notas Importantes
+## Notas Importantes
 
 - Los avatares se cargan desde `pfp/avatars/` con formato `.jpg`
 - El nombre del archivo debe coincidir exactamente con `nombreCanal`
@@ -173,7 +192,7 @@ En `styles.css`, ajustar las variables CSS en `:root` y `html[data-theme="dark"]
 - No utiliza dependencias externas ni frameworks
 - Compatible con navegadores modernos que soportan ES6+
 
-## 🎯 Uso
+## Uso
 
 1. **Navegar**: Usar los botones de paginación para ver más canales
 2. **Buscar**: Escribir en el campo de búsqueda para filtrar por nombre (el embudo sirve para país y suscriptores)
@@ -207,16 +226,16 @@ Cada página carga unos 100 avatares desde internet, así que en la primera visi
 **¿Por qué mi PDF muestra iniciales en vez de avatares?**
 Solo pasa cuando `index.html` se abre con doble clic (`file://`), porque el navegador bloquea la lectura de las imágenes. En el sitio publicado, o a través de un servidor local, el PDF incluye los avatares reales.
 
-## 📄 Licencia
+## Licencia
 
 Este proyecto es un directorio informativo de canales de YouTube. Los datos y avatares son propiedad de sus respectivos creadores.
 
-## 👨‍💻 Desarrollo
+## Desarrollo
 
 Desarrollado como aplicación SPA con HTML, CSS y JavaScript Vanilla, enfocado en rendimiento, accesibilidad y experiencia de usuario.
 
 
-## ➕ Ampliaciones (idioma, Black List, exportación, tema personalizado)
+## Ampliaciones (idioma, Black List, exportación, tema personalizado)
 
 - **Idioma** (`js/i18n.js`): selector English (por defecto) / Русский / Español. Traduce la interfaz y el campo `origen`; nombres de canal, enlaces y datos no se tocan. Se guarda en `localStorage` (`gd_lang`).
 - **BLACK LIST** (`js/blacklist.js`): lista editable en `BLACKLIST_NAMES` (se compara con `nombreCanal`, sin importar mayúsculas/acentos/espacios). Interruptor global en la cabecera (activada por defecto, guardado en `gd_blacklist_enabled`). Filtra de forma solo visual: búsqueda, paginación, tarjetas y exportaciones; `CANALES_INDEX` nunca se modifica.
@@ -227,7 +246,7 @@ Desarrollado como aplicación SPA con HTML, CSS y JavaScript Vanilla, enfocado e
 - **Animaciones de menús** (solo Vanilla, `js/anim.js` + `styles-vanilla.css`): basadas en Fod's Menu Animations de HJfod para Geode y en el pack de texturas Menu Animations de BoomyBoomer (los dos con crédito en el popup de Créditos): el selector de idioma, la BLACK LIST, el botón de tema, el del filtro, el buscador y el de exportar parten de escala 0, entran girando con back-out uno tras otro y luego dan un pequeño pulso; las tarjetas de canal hacen lo mismo en cascada (alternando el sentido, y se repite al cambiar de página o de filtro). Los popups y desplegables aparecen con rebote, las opciones del filtro entran girando una por una y los botones de la esquina rebotan un poco. Un interruptor con check ("Animaciones", justo a la derecha del botón de tema, solo visible en Vanilla) las activa/desactiva y recuerda la elección (`gd_anim`). Se ignora a propósito el ajuste "reducir movimiento" del sistema (son cortas, decorativas y solo en Vanilla).
 - Estilos nuevos en `styles-features.css`.
 
-## 🧰 Scripts de ayuda (`tools/`)
+## Scripts de ayuda (`tools/`)
 
 Scripts pequeños de Python 3 usados al construir el proyecto. La app no los necesita; se ejecutan desde cualquier carpeta con `python tools/<nombre>.py` (encuentran solos la carpeta del proyecto).
 

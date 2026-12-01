@@ -1,6 +1,6 @@
 # YouTube Channel Directory - Geometry Dash
 
-> 🇪🇸 **¿Prefieres leerlo en español?** La documentación completa está en [README-SPANISH.md](README-SPANISH.md).
+> **¿Prefieres leerlo en español?** La documentación completa está en [README-SPANISH.md](README-SPANISH.md).
 
 Single-page web application (SPA) that shows a directory of Geometry Dash–related YouTube channels, with search, pagination and theme switching.
 
@@ -14,7 +14,26 @@ This directory is a **statistics-based list**, not a ranking of who is "good" or
 - **Some creators are controversial in the community** (publicly known cases). For that reason the directory includes a **BLACK LIST** switch (see the FAQ below). It is **on by default**.
 - The channel data and avatars belong to their respective creators.
 
-## 🎯 Main Features
+## Table of contents
+
+- [Disclaimer](#-disclaimer)
+- [Main Features](#main-features)
+- [Project Structure](#-project-structure)
+- [Technologies Used](#technologies-used)
+- [Installation and Running](#installation-and-running)
+- [Detailed Features](#detailed-features)
+- [CSS Variables](#css-variables)
+- [Channel Data](#channel-data)
+- [Customization](#customization)
+- [Important Notes](#important-notes)
+- [Usage](#usage)
+- [FAQ](#-faq)
+- [License](#license)
+- [Development](#development)
+- [Additions (language, Black List, export, themes)](#additions-language-black-list-export-themes)
+- [Helper scripts (`tools/`)](#helper-scripts-tools)
+
+## Main Features
 
 - **Directory of channels**: Full list of Geometry Dash YouTube channels with detailed information
 - **Real-time search**: Filter by channel name (the country has its own filter)
@@ -64,21 +83,21 @@ Proyecto-GD-YoutubeStats/
 └── README-SPANISH.md         # Project documentation (Spanish)
 ```
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **HTML5**: Semantic structure
 - **CSS3**: CSS variables, Grid, Flexbox, transitions
 - **Vanilla JavaScript**: No frameworks or external libraries
 - **Web Fonts**: Neon.woff2 and Minsk-regular.woff
 
-## 🚀 Installation and Running
+## Installation and Running
 
 1. **Clone or download the project**
 2. **Open `index.html`** in a modern web browser
    - No local server required (works over the file:// protocol)
    - Compatible with Chrome, Firefox, Safari, Edge
 
-## 📋 Detailed Features
+## Detailed Features
 
 ### 1. Search System
 - Real-time filtering by channel name
@@ -114,7 +133,7 @@ Proyecto-GD-YoutubeStats/
 - **Fixed header**: Navigation always visible
 - **Scroll-to-top button**: Appears when scrolling down
 
-## 🎨 CSS Variables
+## CSS Variables
 
 The project uses CSS variables to make theme changes easy:
 
@@ -136,7 +155,7 @@ html[data-theme="dark"] {
 }
 ```
 
-## 📊 Channel Data
+## Channel Data
 
 Each channel contains the following information:
 - `nombreCanal`: YouTube channel name
@@ -145,7 +164,7 @@ Each channel contains the following information:
 - `origen`: Country of origin
 - `link`: Direct link to the channel
 
-## 🔧 Customization
+## Customization
 
 ### Change avatar size
 In `styles.css`, edit:
@@ -165,7 +184,7 @@ const ITEMS_PER_PAGE = 100; // Change this value
 ### Modify theme colors
 In `styles.css`, adjust the CSS variables in `:root` and `html[data-theme="dark"]`
 
-## 📝 Important Notes
+## Important Notes
 
 - Avatars are loaded from `pfp/avatars/` in `.jpg` format
 - The file name must match `nombreCanal` exactly
@@ -173,7 +192,7 @@ In `styles.css`, adjust the CSS variables in `:root` and `html[data-theme="dark"
 - It uses no external dependencies or frameworks
 - Compatible with modern browsers that support ES6+
 
-## 🎯 Usage
+## Usage
 
 1. **Browse**: Use the pagination buttons to see more channels
 2. **Search**: Type in the search field to filter by name (use the funnel for country and subscribers)
@@ -207,16 +226,16 @@ Each page loads around 100 avatars from the internet, so on the first visit they
 **Why does my PDF show initials instead of avatars?**
 That only happens when `index.html` is opened by double-click (`file://`), because the browser blocks reading the images. On the hosted site, or through a local server, the PDF includes the real avatars.
 
-## 📄 License
+## License
 
 This project is an informational directory of YouTube channels. The data and avatars belong to their respective creators.
 
-## 👨‍💻 Development
+## Development
 
 Built as an SPA with HTML, CSS and Vanilla JavaScript, focused on performance, accessibility and user experience.
 
 
-## ➕ Additions (language, Black List, export, themes)
+## Additions (language, Black List, export, themes)
 
 - **Language** (`js/i18n.js`): English (default) / Русский / Español selector. Translates the interface and the `origen` field; channel names, links and data are left untouched. Saved in `localStorage` (`gd_lang`).
 - **BLACK LIST** (`js/blacklist.js`): editable list in `BLACKLIST_NAMES` (compared against `nombreCanal`, ignoring case/accents/spaces). Global switch in the header (on by default, saved in `gd_blacklist_enabled`). Visual-only filtering: search, pagination, cards and exports; `CANALES_INDEX` is never modified.
@@ -227,7 +246,7 @@ Built as an SPA with HTML, CSS and Vanilla JavaScript, focused on performance, a
 - **Menu animations** (Vanilla only, `js/anim.js` + `styles-vanilla.css`): after HJfod's Fod's Menu Animations for Geode and BoomyBoomer's Menu Animations texture pack (both credited in the Credits popup): the language select, BLACK LIST, theme button, filter button, search box and export button start at scale 0, spin in with a back-out one after the other and then give a small pulse; the channel cards do the same in a cascade (alternating direction, replayed when you change page or filter). Popups and dropdowns pop in, the filter options spin in one by one and the corner buttons overshoot. A check switch ("Animations", right next to the theme button, only visible in Vanilla) turns them on/off and remembers the choice (`gd_anim`). The OS "reduce motion" setting is ignored on purpose (they're short, decorative, and only in Vanilla).
 - New styles in `styles-features.css`.
 
-## 🧰 Helper scripts (`tools/`)
+## Helper scripts (`tools/`)
 
 Small Python 3 scripts used while building the project. The app doesn't need them; run any of them from anywhere with `python tools/<name>.py` (they find the project folder by themselves).
 
