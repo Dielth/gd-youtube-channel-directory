@@ -69,6 +69,8 @@ Proyecto-GD-YoutubeStats/
 │   ├── jspdf.umd.min.js      # Generación del PDF
 │   └── html2canvas.min.js    # Captura de la página para el PDF
 ├── assets/
+│   ├── favicon_website-x64.ico  # Icono de la página (pestaña del navegador)
+│   ├── favicon_website-x64.png  # Icono de la página (versión PNG)
 │   └── vanilla/              # Texturas, iconos, imágenes sociales y fuentes de Vanilla (.woff2)
 │       ├── logo/             # Páginas de la fuente bitmap del título
 │       ├── credits/          # Iconos de créditos (Colon, HJfod, BoomyBoomer, RobTop)
