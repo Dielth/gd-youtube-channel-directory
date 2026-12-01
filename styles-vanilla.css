@@ -1,0 +1,743 @@
+@charset "UTF-8";
+/*
+ * "Vanilla" theme - the look of the original Geometry Dash menus.
+ * Textures: brown/blue 9-slice boxes and green/cyan buttons from GD; Pusab font with a black outline.
+ * Everything lives under html[data-theme="vanilla"], so the other themes are safe.
+ */
+@font-face {
+  font-family: "Oxygene";
+  src: url("assets/vanilla/Oxygene.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Pusab";
+  src: url("assets/vanilla/Pusab.woff2") format("woff2");
+  font-weight: 100 900; /* single face: stops the browser from faking bold on Latin text */
+}
+
+@font-face { font-family: "GDHelvetica"; src: url("assets/vanilla/Helvetica.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "GDHelvetica"; src: url("assets/vanilla/Helvetica-Bold.woff2") format("woff2"); font-weight: 700; }
+
+html[data-theme="vanilla"] {
+  --bg-color: #0a54c4;
+  --text-color: #ffffff;
+  --card-bg: #995533;
+  --card-text: #ffffff;
+  --card-hover: #a85f3a;
+  --button-bg: #7ade2d;
+  --button-hover: #92ea4a;
+  --button-disabled: #737d97;
+  --accent-color: #ffc800;
+  --header-bg: #002e73;
+  --footer-bg: #002e73;
+  --border-color: #000000;
+  --gd-gold: #ffc800;
+  --gd-dark-brown: #663722;
+  --gd-stroke: 0.12em #000;
+  color-scheme: dark;
+}
+
+html[data-theme="vanilla"] body {
+  background: linear-gradient(#0065fd, #002e73) fixed;
+  font-family: "Pusab", Arial, sans-serif;
+}
+
+/* Titles, buttons and numbers: Pusab, thin centered black outline + shadow, same as GDColon's tools.
+   Outline is in em so it scales (~0.045em); thicker gets muddy at small sizes. */
+html[data-theme="vanilla"] h1,
+html[data-theme="vanilla"] .theme-toggle,
+html[data-theme="vanilla"] .menu-item strong,
+html[data-theme="vanilla"] .channel-name,
+html[data-theme="vanilla"] .channel-subscribers,
+html[data-theme="vanilla"] .pagination button,
+html[data-theme="vanilla"] .custom-title,
+html[data-theme="vanilla"] .menu-item:not(:has(strong)) {
+  font-family: "Pusab", Arial, sans-serif;
+  font-weight: normal;
+  color: #fff;
+  letter-spacing: 0.02em;
+  -webkit-text-stroke: 0.045em #000;
+  text-shadow: 0.07em 0.07em 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Secondary text: readable sans-serif, no outline (like GDColon's body text) */
+html[data-theme="vanilla"] .channel-origin,
+html[data-theme="vanilla"] .channel-link,
+html[data-theme="vanilla"] .results-info,
+html[data-theme="vanilla"] .custom-hint,
+html[data-theme="vanilla"] .export-status,
+html[data-theme="vanilla"] .menu-item small,
+html[data-theme="vanilla"] .range-scale,
+html[data-theme="vanilla"] .pdf-panel label output {
+  font-family: "GDHelvetica", Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0;
+  -webkit-text-stroke: 0;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.45);
+}
+
+/* Header and footer: dark blue bar with a black edge */
+html[data-theme="vanilla"] header {
+  background: linear-gradient(#0a4fb0, #002e73);
+  border-bottom: 4px solid #000;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+}
+html[data-theme="vanilla"] footer {
+  background: linear-gradient(#002e73, #001a45);
+  border-top: 4px solid #000;
+}
+html[data-theme="vanilla"] h1 { font-size: 2.2rem; color: var(--gd-gold); }
+
+/* Buttons: GD green box (9-slice) */
+html[data-theme="vanilla"] .theme-toggle,
+html[data-theme="vanilla"] .pagination button {
+  background-color: #7ade2d;
+  border: 9px solid transparent;
+  border-image: url("assets/vanilla/btn-green.png") 16% round;
+  border-radius: 10px;
+  padding: 0.1rem 0.9rem;
+  min-height: 48px;
+  font-size: 1.05rem;
+  line-height: 1.1;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+html[data-theme="vanilla"] .theme-toggle:hover,
+html[data-theme="vanilla"] .pagination button:hover:not(:disabled) {
+  background-color: #7ade2d;
+  filter: brightness(1.15);
+}
+html[data-theme="vanilla"] .theme-toggle:active,
+html[data-theme="vanilla"] .pagination button:active:not(:disabled) { transform: scale(0.95); }
+
+html[data-theme="vanilla"] .pagination button.active {
+  background-color: #24e5e4;
+  border-image-source: url("assets/vanilla/btn-cyan.png");
+  color: #fff;
+}
+html[data-theme="vanilla"] .pagination button:disabled {
+  background-color: #737d97;
+  border-image-source: url("assets/vanilla/btn-darkgrey.png");
+  opacity: 0.8;
+  filter: grayscale(0.2);
+}
+html[data-theme="vanilla"] .bl-state {
+  background: rgba(0, 0, 0, 0.35);
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+}
+html[data-theme="vanilla"] .bl-toggle.on .bl-state { background: #24e5e4; color: #000; }
+
+/* Search: dark field + GD magnifier button (gdbrowser's search-glass) on the right */
+html[data-theme="vanilla"] .search-container {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+html[data-theme="vanilla"] .search-container input {
+  flex: 1;
+  min-width: 0;
+  height: 3rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  border: 3px solid #000;
+  border-radius: 12px;
+  padding: 0 1rem;
+  font-family: "Pusab", Arial, sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  box-shadow: inset 0 3px 0 rgba(0, 0, 0, 0.25);
+}
+html[data-theme="vanilla"] .search-container input:focus { border-color: var(--gd-gold); box-shadow: inset 0 3px 0 rgba(0, 0, 0, 0.25); }
+html[data-theme="vanilla"] .search-container input::placeholder { color: #fff; opacity: 0.4; }
+html[data-theme="vanilla"] .search-icon { display: none; }
+html[data-theme="vanilla"] .search-container::after {
+  content: "";
+  flex: 0 0 auto;
+  height: 3rem;
+  aspect-ratio: 158 / 122;
+  background: url("assets/vanilla/search-glass.png") center / contain no-repeat;
+  pointer-events: none;
+}
+
+/* Channel cards: GD brown box (9-slice) */
+html[data-theme="vanilla"] .channel-card {
+  background-color: #995533;
+  border: 16px solid transparent;
+  border-image: url("assets/vanilla/box-brown.png") 12% round;
+  border-radius: 20px;
+  padding: 0.9rem 0.8rem 0.8rem;
+  padding-top: 2.6rem;
+  gap: 0.4rem;
+  text-align: center;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+html[data-theme="vanilla"] .channel-card:hover {
+  background-color: #995533;
+  filter: brightness(1.1);
+  box-shadow: none;
+}
+html[data-theme="vanilla"] .channel-avatar {
+  top: -52px;
+  background-color: #663722;
+  border: 4px solid #000;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.3);
+}
+html[data-theme="vanilla"] .channel-name { color: var(--gd-gold); font-size: 1.45rem; line-height: 1.2; }
+html[data-theme="vanilla"] .channel-subscribers { opacity: 1; font-size: 1.05rem; }
+html[data-theme="vanilla"] .channel-origin { opacity: 1; font-size: 0.95rem; color: #ffe6a8; }
+html[data-theme="vanilla"] .channel-link { font-size: 1.1rem; margin-top: 0.3rem; }
+html[data-theme="vanilla"] .channel-link { color: #24e5e4; text-decoration: none; }
+html[data-theme="vanilla"] .channel-link:hover { opacity: 1; text-decoration: underline; filter: brightness(1.2); }
+
+/* Dropdown menus: GD blue box */
+html[data-theme="vanilla"] .dropdown-menu {
+  background-color: #334499;
+  border: 14px solid transparent;
+  border-image: url("assets/vanilla/box-blue.png") 12% round;
+  border-radius: 16px;
+  color: #fff;
+  box-shadow: none;
+  padding: 0.2rem;
+}
+html[data-theme="vanilla"] .menu-item { font-size: 1.1rem; padding: 0.6rem 0.8rem; }
+html[data-theme="vanilla"] .menu-item strong { font-size: 1.15rem; }
+html[data-theme="vanilla"] .menu-item:hover { background-color: rgba(255, 255, 255, 0.15); }
+html[data-theme="vanilla"] .menu-item.active::before { color: var(--gd-gold); }
+html[data-theme="vanilla"] .menu-item small { opacity: 0.9; font-size: 0.8rem; margin-top: 0.15rem; }
+html[data-theme="vanilla"] .pdf-panel { border-top-color: rgba(0, 0, 0, 0.5); }
+
+/* PDF slider: same as GDColon - 9-slice track (border-image) + gold thumb; thumb travels the whole inner box */
+html[data-theme="vanilla"] .pdf-panel input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: calc(100% - 4px);
+  height: 22px;
+  min-height: 22px;
+  margin: 0.9rem 2px 0.6rem;
+  padding: 0;
+  background: transparent;
+  border: 1px solid;
+  border-image: url("assets/vanilla/slider-track.png") 21 22 22 21 / 15px 15px 15px 15px stretch;
+  cursor: pointer;
+  overflow: visible;
+}
+html[data-theme="vanilla"] .pdf-panel input[type="range"]::-webkit-slider-runnable-track { background: transparent; }
+html[data-theme="vanilla"] .pdf-panel input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 36px;
+  height: 36px;
+  background: url("assets/vanilla/slider-thumb-new.png") center / 100% no-repeat;
+  border: 0;
+}
+html[data-theme="vanilla"] .pdf-panel input[type="range"]::-webkit-slider-thumb:active { background-image: url("assets/vanilla/slider-thumb-active.png"); }
+html[data-theme="vanilla"] .pdf-panel input[type="range"]::-moz-range-track { background: transparent; }
+html[data-theme="vanilla"] .pdf-panel input[type="range"]::-moz-range-thumb {
+  width: 36px; height: 36px; border: 0; border-radius: 0;
+  background: url("assets/vanilla/slider-thumb-new.png") center / 100% no-repeat;
+}
+html[data-theme="vanilla"] .pdf-panel input[type="range"]::-moz-range-thumb:active { background-image: url("assets/vanilla/slider-thumb-active.png"); }
+html[data-theme="vanilla"] .range-scale { opacity: 0.9; }
+
+/* Back to top: keyframeIcon_001 from GJ_GameSheet02 (the arrow is part of the image) */
+html[data-theme="vanilla"] .scroll-to-top {
+  background: url("assets/vanilla/keyframe-icon.png") center / contain no-repeat;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: transparent;
+  font-size: 0;
+}
+html[data-theme="vanilla"] .scroll-to-top:hover {
+  background-color: transparent;
+  box-shadow: none;
+  filter: brightness(1.15) drop-shadow(0 3px 0 rgba(0, 0, 0, 0.3));
+}
+
+/* PDF: blue gradient background like the game screen */
+html[data-theme="vanilla"] .pdf-page { background: linear-gradient(#0065fd, #002e73); }
+html[data-theme="vanilla"] .pdf-page .pdf-head { border-bottom-color: #000; }
+html[data-theme="vanilla"] .pdf-page .channel-card { transition: none; filter: none; }
+/* html2canvas can't do border-image, calc() in gradients or spread shadows, so in the PDF the GD box is faked:
+   black border + flat color with top/bottom strips + a white ring drawn with ::before */
+html[data-theme="vanilla"] .pdf-page .channel-card {
+  border: 5px solid #000;
+  border-image: none;
+  border-radius: 18px;
+  background-color: #995533;
+  background-image: linear-gradient(#ffa04a, #ffa04a), linear-gradient(#5c3015, #5c3015);
+  background-position: top, bottom;
+  background-size: 100% 7px, 100% 8px;
+  background-repeat: no-repeat;
+  box-shadow: none;
+}
+html[data-theme="vanilla"] .pdf-page .channel-card::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border: 3px solid #fff;
+  border-radius: 23px;
+  pointer-events: none;
+}
+html[data-theme="vanilla"] .pdf-page .pdf-meta { opacity: 1; color: #d6e6ff; }
+
+@media (max-width: 768px) {
+  html[data-theme="vanilla"] h1 { font-size: 1.4rem; }
+  html[data-theme="vanilla"] .theme-toggle,
+  html[data-theme="vanilla"] .pagination button { padding: 0.1rem 0.5rem; min-height: 40px; font-size: 1rem; }
+  html[data-theme="vanilla"] .channel-name { font-size: 1.3rem; }
+  html[data-theme="vanilla"] .channel-card { border-width: 14px; }
+}
+
+/* Dropdown arrows: GD's btn_down (gdcolon.com/assets/gdfont/btn_down.png) */
+html[data-theme="vanilla"] .caret {
+  display: inline-block;
+  width: 1.6em;
+  height: 1.6em;
+  margin: -0.4em 0 -0.4em 0.2em;
+  vertical-align: middle;
+  font-size: 0.9rem;
+  color: transparent;
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  background: url("assets/vanilla/btn-down.png") center / contain no-repeat;
+  overflow: hidden;
+}
+html[data-theme="vanilla"] .lang-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 2.4rem;
+  background-image: url("assets/vanilla/btn-down.png");
+  background-repeat: no-repeat;
+  background-position: right 0.2rem center;
+  background-size: 1.7rem 1.7rem;
+}
+
+/* Export options (PDF/CSV/JSON): GD download button on the left */
+html[data-theme="vanilla"] .menu-item[data-export] {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 0.7rem;
+  align-items: center;
+  text-align: left;
+}
+html[data-theme="vanilla"] .menu-item[data-export]::before {
+  content: "";
+  grid-row: 1 / span 2;
+  width: 2.6rem;
+  height: 2.6rem;
+  background: url("assets/vanilla/btn-download.png") center / contain no-repeat;
+}
+html[data-theme="vanilla"] .menu-item[data-export] strong { align-self: end; }
+html[data-theme="vanilla"] .menu-item[data-export] small { align-self: start; margin-top: 0; }
+
+/* Theme picker: GD checkboxes (check_on / check_off) */
+html[data-theme="vanilla"] .menu-item[data-theme-choice] {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.7rem;
+}
+html[data-theme="vanilla"] .menu-item[data-theme-choice]::before,
+html[data-theme="vanilla"] .menu-item[data-theme-choice].active::before {
+  content: "";
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  background: url("assets/vanilla/check-off.png") center / contain no-repeat;
+}
+html[data-theme="vanilla"] .menu-item[data-theme-choice].active::before {
+  background-image: url("assets/vanilla/check-on.png");
+}
+
+/* Previous / Next: GD arrows (arrow_left / arrow_right) */
+html[data-theme="vanilla"] .nav-arrow {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: middle;
+  margin-top: -0.25em;
+  font-size: 1em;
+  color: transparent;
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  overflow: hidden;
+  background: center / contain no-repeat;
+}
+html[data-theme="vanilla"] .nav-arrow-left { background-image: url("assets/vanilla/arrow-left.png"); }
+html[data-theme="vanilla"] .nav-arrow-right { background-image: url("assets/vanilla/arrow-right.png"); }
+html[data-theme="vanilla"] .pagination button:disabled .nav-arrow { opacity: 0.5; }
+
+/* "Change Theme": GD colors icon (iconkit colors.png), only on that button */
+html[data-theme="vanilla"] #themeToggle .caret {
+  background-image: url("assets/vanilla/btn-colors.png");
+  width: 1.9em;
+  height: 1.9em;
+  margin: -0.6em 0 -0.6em 0.2em;
+}
+
+/* Title: Oxygene, green hard-stop gradient (light top, dark bottom), black + thin white outline and shadow, like GD's font generator */
+html[data-theme="vanilla"] header h1 {
+  font-family: "Oxygene", "Pusab", sans-serif;
+  font-size: 2.3rem;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: transparent;
+  background: linear-gradient(to bottom, #d4ff7a 0%, #b6f24a 48%, #7ade2d 52%, #5bb81c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+  filter:
+    drop-shadow(2px 0 0 #000) drop-shadow(-2px 0 0 #000) drop-shadow(0 2px 0 #000) drop-shadow(0 -2px 0 #000)
+    drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff)
+    drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.35));
+}
+@media (max-width: 768px) {
+  html[data-theme="vanilla"] header h1 { font-size: 1.5rem; }
+}
+
+/* BLACK LIST: accountBtn_blocked_001 (GJ_GameSheet03) icon to the left of the text */
+html[data-theme="vanilla"] .bl-toggle::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 2em;
+  height: 2em;
+  margin: -0.5em 0;
+  background: url("assets/vanilla/blocked-icon.png") center / contain no-repeat;
+}
+
+/* Bitmap title (js/vanilla-title.js): the <canvas> only shows in Vanilla, the <h1> stays for screen readers.
+   If the canvas can't draw the text (e.g. Cyrillic), the Oxygene <h1> stays visible as a fallback. */
+.vanilla-title { display: none; }
+html[data-theme="vanilla"] .vanilla-title:not([hidden]) { display: block; max-width: 100%; height: auto !important; image-rendering: auto; }
+/* the plain h1 stays invisible until js/vanilla-title.js decides: bitmap (data-bitmap) or fallback (data-fallback) */
+html[data-theme="vanilla"] header h1:not([data-bitmap]):not([data-fallback]) { visibility: hidden; }
+html[data-theme="vanilla"] header h1[data-bitmap] {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  filter: none;
+}
+@media (max-width: 560px) {
+  html[data-theme="vanilla"] .vanilla-title:not([hidden]) { width: min(100%, 320px) !important; }
+}
+
+/* Russian: the logo font has no Cyrillic, so the title goes back to gold Pusab with outline (like before) */
+html[data-theme="vanilla"][lang="ru"] header h1 {
+  font-family: "Pusab", Arial, sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--gd-gold);
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  -webkit-text-stroke: 0.045em #000;
+  text-shadow: 0.07em 0.07em 0 rgba(0, 0, 0, 0.3);
+  filter: none;
+}
+@media (max-width: 768px) {
+  html[data-theme="vanilla"][lang="ru"] header h1 { font-size: 1.5rem; }
+}
+
+/* Small phones: smaller search text so the placeholder isn't cut off */
+@media (max-width: 420px) {
+  html[data-theme="vanilla"] .search-container input { font-size: 0.85rem; letter-spacing: 0; padding: 0 0.7rem; }
+}
+
+/* YouTube icon (gdbrowser) in the bottom right corner of each card, just decoration */
+html[data-theme="vanilla"] .channel-card::after {
+  content: "";
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  width: 2.6rem;
+  height: 2.6rem;
+  background: url("assets/vanilla/youtube.png") center / contain no-repeat;
+  pointer-events: none;
+}
+
+.pdf-page .pdf-logo { display: block; max-width: 100%; margin: -10px 0 -6px; } /* the canvas has transparent padding around the letters, trim it so the header isn't so tall */
+
+/* Russian: Pusab has no Cyrillic, so those letters fall back to Arial; make that fallback bold so it reads like the rest */
+html[data-theme="vanilla"][lang="ru"] h1,
+html[data-theme="vanilla"][lang="ru"] .theme-toggle,
+html[data-theme="vanilla"][lang="ru"] .menu-item strong,
+html[data-theme="vanilla"][lang="ru"] .menu-item:not(:has(strong)),
+html[data-theme="vanilla"][lang="ru"] .channel-name,
+html[data-theme="vanilla"][lang="ru"] .channel-subscribers,
+html[data-theme="vanilla"][lang="ru"] .pagination button,
+html[data-theme="vanilla"][lang="ru"] .custom-title,
+html[data-theme="vanilla"][lang="ru"] .credits-header { font-weight: 700; }
+
+/* Mobile: the Vanilla buttons are chunky, so the header would eat a third of the screen if it stayed sticky */
+@media (max-width: 768px) {
+  html[data-theme="vanilla"] header { position: relative; }
+  html[data-theme="vanilla"] .header-controls { gap: 0.3rem; }
+  html[data-theme="vanilla"] .header-controls .theme-toggle { font-size: 0.85rem; min-height: 42px; border-width: 8px; padding: 0.05rem 0.6rem; }
+  html[data-theme="vanilla"] .header-controls .lang-select { padding-right: 2.2rem; }
+  html[data-theme="vanilla"] .bl-toggle { gap: 0.35rem; }
+  html[data-theme="vanilla"] footer { padding-bottom: 4.5rem; } /* room so the back-to-top button doesn't cover the last page buttons */
+  html[data-theme="vanilla"] .menu-item[data-theme-choice] { justify-content: flex-start; padding-left: 1rem; }
+  html[data-theme="vanilla"] .bl-toggle::before { width: 1.7em; height: 1.7em; }
+  html[data-theme="vanilla"] #themeToggle .caret { width: 1.6em; height: 1.6em; }
+}
+
+/* Tiny phones (320px): a bit smaller still so the whole placeholder fits */
+@media (max-width: 360px) {
+  html[data-theme="vanilla"] .search-container input { font-size: 0.72rem; padding: 0 0.5rem; }
+  html[data-theme="vanilla"] .search-container::after { height: 2.6rem; }
+  html[data-theme="vanilla"] .search-container input { height: 2.6rem; }
+}
+
+/* The header content can use up to 1400px (the animations switch made the controls wider), and below ~1360px the title
+   and the buttons wrap onto two rows, so a sticky header would take a big part of the screen there */
+html[data-theme="vanilla"] .header-content { max-width: 1400px; }
+@media (max-width: 1360px) {
+  html[data-theme="vanilla"] header { position: relative; }
+}
+
+/* PDF fallback title (Russian): tighter line height so the header isn't taller than the logo one and the page fits the same 5 rows */
+html[data-theme="vanilla"] .pdf-page .pdf-head h1 { line-height: 1.1; }
+
+/* ---------- Credits popup in Vanilla: GD brown box, Pusab text, GD close/arrow buttons ---------- */
+html[data-theme="vanilla"] .credits-box {
+  background-color: #995533;
+  border: 22px solid transparent;
+  border-image: url("assets/vanilla/box-brown.png") 12% round;
+  border-radius: 24px;
+  box-shadow: none;
+  padding: 0.6rem 3rem;
+  min-height: 340px;
+  color: #fff;
+}
+html[data-theme="vanilla"] .credits-header,
+html[data-theme="vanilla"] .credits-name {
+  font-family: "Pusab", Arial, sans-serif;
+  font-weight: normal;
+  letter-spacing: 0.02em;
+  -webkit-text-stroke: 0.045em #000;
+  text-shadow: 0.07em 0.07em 0 rgba(0, 0, 0, 0.3);
+}
+html[data-theme="vanilla"] .credits-header { color: #fff; font-size: 1.6rem; line-height: 1.2; }
+html[data-theme="vanilla"] .credits-name { color: var(--gd-gold); font-size: 3rem; line-height: 1.1; }
+html[data-theme="vanilla"] .credits-close,
+html[data-theme="vanilla"] .credits-arrow {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+html[data-theme="vanilla"] .credits-close { width: 3.6rem; height: 3.6rem; top: -1.7rem; left: -1.7rem; }
+html[data-theme="vanilla"] .credits-arrow { width: 2.6rem; height: 3rem; }
+html[data-theme="vanilla"] .credits-prev { left: 0.2rem; }
+html[data-theme="vanilla"] .credits-next { right: 0.2rem; }
+html[data-theme="vanilla"] .credits-close img,
+html[data-theme="vanilla"] .credits-arrow img { display: block; width: 100%; height: 100%; object-fit: contain; }
+html[data-theme="vanilla"] .credits-close .glyph,
+html[data-theme="vanilla"] .credits-arrow .glyph { display: none; }
+html[data-theme="vanilla"] .credits-close:hover, html[data-theme="vanilla"] .credits-arrow:hover { filter: brightness(1.15); background: none; }
+
+@media (max-width: 768px) {
+  html[data-theme="vanilla"] .credits-box { padding: 0.4rem 2.6rem; }
+  html[data-theme="vanilla"] .credits-header { font-size: 1.15rem; }
+  html[data-theme="vanilla"] .credits-name { font-size: 2.1rem; }
+  html[data-theme="vanilla"] .credits-close { width: 3rem; height: 3rem; top: -1.4rem; left: -1.4rem; }
+}
+
+/* ---------- Filters in Vanilla: GD green funnel button + brown "Options"-style box with the check PNGs ---------- */
+html[data-theme="vanilla"] .filter-btn {
+  width: 3.4rem;
+  height: 3rem;
+  background-color: #7ade2d;
+  border: 9px solid transparent;
+  border-image: url("assets/vanilla/btn-green.png") 16% round;
+  border-radius: 10px;
+  color: #fff;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+html[data-theme="vanilla"] .filter-btn:hover { background-color: #7ade2d; filter: brightness(1.15); }
+html[data-theme="vanilla"] .filter-btn:active { transform: scale(0.95); }
+html[data-theme="vanilla"] .filter-btn.active { background-color: #24e5e4; border-image-source: url("assets/vanilla/btn-cyan.png"); color: #fff; }
+html[data-theme="vanilla"] .filter-btn .funnel { width: 1.5rem; height: 1.5rem; filter: drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000) drop-shadow(1px 2px 0 rgba(0, 0, 0, 0.35)); }
+html[data-theme="vanilla"] .filter-badge {
+  top: -12px;
+  right: -12px;
+  background-color: #ff4d4d;
+  border: 2px solid #000;
+  color: #fff;
+  font-family: "Pusab", Arial, sans-serif;
+  -webkit-text-stroke: 0.04em #000;
+}
+
+html[data-theme="vanilla"] .filter-box {
+  width: min(820px, 100%);
+  background-color: #995533;
+  border: 22px solid transparent;
+  border-image: url("assets/vanilla/box-brown.png") 12% round;
+  border-radius: 24px;
+  box-shadow: none;
+  padding: 0.2rem 1.4rem 0.6rem;
+  color: #fff;
+}
+html[data-theme="vanilla"] .filter-title,
+html[data-theme="vanilla"] .f-heading,
+html[data-theme="vanilla"] .f-label {
+  font-family: "Pusab", Arial, sans-serif;
+  font-weight: normal;
+  letter-spacing: 0.02em;
+  color: #fff;
+  -webkit-text-stroke: 0.045em #000;
+  text-shadow: 0.07em 0.07em 0 rgba(0, 0, 0, 0.3);
+}
+html[data-theme="vanilla"] .filter-title { color: var(--gd-gold); font-size: 2.4rem; }
+html[data-theme="vanilla"] .f-heading { font-size: 1.3rem; }
+html[data-theme="vanilla"] .f-label { font-size: 0.95rem; }
+html[data-theme="vanilla"] .f-hint,
+html[data-theme="vanilla"] .f-count,
+html[data-theme="vanilla"] .f-match {
+  font-family: "GDHelvetica", Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  color: #ffe6a8;
+  opacity: 1;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.45);
+}
+html[data-theme="vanilla"] .f-hint { font-size: 0.8rem; }
+html[data-theme="vanilla"] .f-count { font-size: 0.78rem; }
+html[data-theme="vanilla"] .f-match { font-size: 0.95rem; }
+html[data-theme="vanilla"] .f-opt:hover { background-color: rgba(255, 255, 255, 0.12); }
+html[data-theme="vanilla"] .filter-foot { border-top-color: rgba(0, 0, 0, 0.45); }
+
+/* blocked options: dimmed and grey, no hover */
+html[data-theme="vanilla"] .f-opt:disabled { opacity: 0.45; }
+html[data-theme="vanilla"] .f-opt:disabled .f-box { filter: grayscale(1) brightness(0.75); }
+html[data-theme="vanilla"] .f-opt:disabled:hover { background: none; }
+
+/* the PNG checks replace the toggle SVG */
+html[data-theme="vanilla"] .f-box {
+  width: 2.2rem;
+  height: 2.2rem;
+  background: url("assets/vanilla/check-off.png") center / contain no-repeat;
+}
+html[data-theme="vanilla"] .f-opt[aria-checked="true"] .f-box { background-image: url("assets/vanilla/check-on.png"); }
+html[data-theme="vanilla"] .f-tg { display: none; }
+
+/* Russian: Cyrillic falls back to Arial, so keep it bold like the rest */
+html[data-theme="vanilla"][lang="ru"] .filter-title,
+html[data-theme="vanilla"][lang="ru"] .f-heading,
+html[data-theme="vanilla"][lang="ru"] .f-label { font-weight: 700; }
+
+@media (max-width: 768px) {
+  html[data-theme="vanilla"] .filter-box { padding: 0.1rem 0.8rem 0.4rem; border-width: 18px; }
+  html[data-theme="vanilla"] .filter-title { font-size: 1.8rem; }
+  html[data-theme="vanilla"] .filter-btn { width: 3rem; height: 2.8rem; }
+}
+
+/* ---------- Menu animations (after HJfod's Menu Animations for Geode, Vanilla only) ---------- */
+/* BackOut ~ cubic-bezier(.34,1.56,.64,1), ExponentialOut ~ cubic-bezier(.16,1,.3,1). Individual props
+   (scale / rotate / translate) are used on purpose so they do not fight the transforms already on those elements. */
+@keyframes gdPopIn { from { scale: 0; rotate: -8deg; opacity: 0; } to { scale: 1; rotate: 0deg; opacity: 1; } }
+@keyframes gdPopOut { to { scale: 0; rotate: 6deg; opacity: 0; } }
+@keyframes gdFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes gdFadeOut { to { opacity: 0; } }
+@keyframes gdItemIn { from { scale: 0; rotate: var(--rot, -90deg); } to { scale: 1; rotate: 0deg; } }
+@keyframes gdDrop { from { translate: 0 -70px; opacity: 0; } to { translate: 0 0; opacity: 1; } }
+@keyframes gdScaleIn { from { scale: 0; } to { scale: 1; } }
+@keyframes gdPulse { 0% { scale: 1; } 30% { scale: 1.12; animation-timing-function: cubic-bezier(0.68, -0.55, 0.27, 1.55); } 100% { scale: 1; } }
+@keyframes gdMenuIn { from { scale: 0.5; opacity: 0; } to { scale: 1; opacity: 1; } }
+
+/* popups: the box pops in, the dark backdrop fades; closing plays the reverse (see js/anim.js) */
+html[data-theme="vanilla"] .credits-popup:not([hidden]),
+html[data-theme="vanilla"] .filter-popup:not([hidden]) { animation: gdFade 0.25s ease-out backwards; }
+html[data-theme="vanilla"] .credits-popup:not([hidden]) .credits-box,
+html[data-theme="vanilla"] .filter-popup:not([hidden]) .filter-box { animation: gdPopIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) backwards; }
+html[data-theme="vanilla"] .credits-popup.closing,
+html[data-theme="vanilla"] .filter-popup.closing { animation: gdFadeOut 0.22s ease-in forwards; }
+html[data-theme="vanilla"] .credits-popup.closing .credits-box,
+html[data-theme="vanilla"] .filter-popup.closing .filter-box { animation: gdPopOut 0.22s cubic-bezier(0.5, 0, 0.75, 0) forwards; }
+
+/* the options pop in one after another, alternating the spin like Fod's main menu buttons */
+html[data-theme="vanilla"] .filter-popup:not([hidden]):not(.closing) .f-opt {
+  animation: gdItemIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+  animation-delay: calc(0.18s + var(--i, 0) * 22ms);
+}
+html[data-theme="vanilla"] .f-opt:nth-child(odd) { --rot: -90deg; }
+html[data-theme="vanilla"] .f-opt:nth-child(even) { --rot: 90deg; }
+
+/* Intro, after Fod's main menu: every control starts at scale 0, rotated 90deg (the first one the other way, like his play button),
+   and spins into place with a back-out, one after the other. Afterwards the buttons give a small pulse (his "ease-in then back-in-out").
+   Times are squeezed a bit (Fod uses 0.25s steps and 1.25s) so the page does not take 4s to show up. */
+html[data-theme="vanilla"] .vanilla-title:not([hidden]),
+html[data-theme="vanilla"] header h1:not([data-bitmap]) { animation: gdDrop 1s cubic-bezier(0.34, 1.56, 0.64, 1) backwards; }
+
+html[data-theme="vanilla"] #langSelect,
+html[data-theme="vanilla"] #blacklistToggle,
+html[data-theme="vanilla"] #themeToggle,
+html[data-theme="vanilla"] #filterBtn,
+html[data-theme="vanilla"] #animToggle,
+html[data-theme="vanilla"] #exportToggle {
+  animation:
+    gdItemIn 1s cubic-bezier(0.34, 1.56, 0.64, 1) var(--d, 0s) backwards,
+    gdPulse 0.9s ease-in calc(var(--d, 0s) + 1.5s);
+}
+html[data-theme="vanilla"] #langSelect { --d: 0.3s; --rot: -90deg; }
+html[data-theme="vanilla"] #blacklistToggle { --d: 0.42s; --rot: 90deg; }
+html[data-theme="vanilla"] #themeToggle { --d: 0.54s; --rot: 90deg; }
+html[data-theme="vanilla"] #filterBtn { --d: 0.78s; --rot: -90deg; }
+html[data-theme="vanilla"] #animToggle { --d: 0.66s; --rot: -90deg; }
+html[data-theme="vanilla"] #exportToggle { --d: 1.02s; --rot: 90deg; }
+
+/* the search bar: the container pops in first, the box inside follows */
+html[data-theme="vanilla"] .search-container { animation: gdScaleIn 1s cubic-bezier(0.34, 1.56, 0.64, 1) 0.66s backwards; }
+html[data-theme="vanilla"] #channelSearch { animation: gdScaleIn 1s cubic-bezier(0.34, 1.56, 0.64, 1) 0.9s backwards; }
+
+/* channel cards: same spin, alternating direction, in a cascade (it replays when you change page or filter) */
+html[data-theme="vanilla"] #channelsContainer .channel-card {
+  animation: gdItemIn 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+  animation-delay: calc(0.15s + var(--i, 0) * 60ms);
+}
+html[data-theme="vanilla"] #channelsContainer .channel-card:nth-child(odd) { --rot: -90deg; }
+html[data-theme="vanilla"] #channelsContainer .channel-card:nth-child(even) { --rot: 90deg; }
+
+/* dropdown menus pop out of their button */
+html[data-theme="vanilla"] .dropdown-menu:not([hidden]) { animation: gdMenuIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) backwards; transform-origin: top right; }
+
+/* corner buttons overshoot a bit when they slide up */
+html[data-theme="vanilla"] .corner-buttons { transition: opacity 0.3s ease, transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), visibility 0.3s ease; }
+
+
+/* ---------- Animations on/off (right next to Change Theme, only in Vanilla) ---------- */
+html[data-theme="vanilla"] .anim-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0 0.3rem;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-family: "Pusab", Arial, sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: #fff;
+  -webkit-text-stroke: 0.045em #000;
+  text-shadow: 0.07em 0.07em 0 rgba(0, 0, 0, 0.3);
+}
+html[data-theme="vanilla"] .anim-box {
+  width: 1.8rem;
+  height: 1.8rem;
+  background: url("assets/vanilla/check-on.png") center / contain no-repeat;
+}
+html[data-theme="vanilla"] .anim-toggle[aria-checked="false"] .anim-box { background-image: url("assets/vanilla/check-off.png"); }
+html[data-theme="vanilla"] .anim-toggle:hover { filter: brightness(1.15); }
+html[data-theme="vanilla"][lang="ru"] .anim-toggle { font-weight: 700; }
+
+/* switched off: nothing animates (keyframes and the corner buttons' slide) */
+html[data-theme="vanilla"][data-anim="off"] *,
+html[data-theme="vanilla"][data-anim="off"] *::before,
+html[data-theme="vanilla"][data-anim="off"] *::after { animation: none !important; }
+html[data-theme="vanilla"][data-anim="off"] .corner-buttons { transition: none; }

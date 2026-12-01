@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="vanilla">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GD YouTube Channel Directory</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-features.css">
+  <link rel="stylesheet" href="styles-vanilla.css">
+  <!-- runs before first paint so a saved "animations off" never flashes the intro -->
+  <script>try { if (localStorage.getItem('gd_anim') === 'off') document.documentElement.dataset.anim = 'off'; } catch (e) {}</script>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1 data-i18n="h1">GD Channel Directory</h1>
+      <canvas class="vanilla-title" id="vanillaTitle" hidden></canvas>
+      <div class="header-controls">
+        <label class="visually-hidden" for="langSelect" data-i18n="lang_label">Language</label>
+        <select class="theme-toggle lang-select" id="langSelect">
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="ru">Русский</option>
+        </select>
+
+        <button class="theme-toggle bl-toggle" id="blacklistToggle" role="switch" aria-checked="true">
+          <span class="bl-name">BLACK LIST</span>
+          <span class="bl-state" id="blacklistState">ON</span>
+        </button>
+
+        <div class="dropdown" id="themeDropdown">
+          <button class="theme-toggle" id="themeToggle" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="theme_btn">Change Theme</span> <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="dropdown-menu" id="themeMenu" hidden>
+            <button class="menu-item" data-theme-choice="vanilla">Vanilla</button>
+            <button class="menu-item" data-theme-choice="light" data-i18n="theme_o1">Light theme</button>
+            <button class="menu-item" data-theme-choice="dark" data-i18n="theme_o2">Dark theme</button>
+          </div>
+        </div>
+
+        <!-- animations on/off, only visible in Vanilla (see styles-vanilla.css) -->
+        <button class="anim-toggle" id="animToggle" type="button" role="switch" aria-checked="true">
+          <span class="anim-box" aria-hidden="true"></span>
+          <span class="anim-label" data-i18n="anim_label">Animations</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="search-row">
+      <div class="search-container">
+        <button class="filter-btn" id="filterBtn" type="button" aria-haspopup="dialog" data-i18n-title="filter_btn" data-i18n-aria="filter_btn">
+          <svg class="funnel" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M14 12v7.88c.04.3-.06.62-.29.83a.996.996 0 0 1-1.41 0l-2.01-2.01a.99.99 0 0 1-.29-.83V12h-.03L4.21 4.62a1 1 0 0 1 .17-1.4c.19-.14.4-.22.62-.22h14c.22 0 .43.08.62.22a1 1 0 0 1 .17 1.4L14.03 12z"></path></svg>
+          <span class="filter-badge" id="filterBadge" hidden></span>
+        </button>
+        <input type="text" id="channelSearch" data-i18n-placeholder="search_ph" placeholder="Search by name...">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </div>
+
+      <div class="dropdown export-dropdown" id="exportDropdown">
+        <button class="theme-toggle export-btn" id="exportToggle" aria-haspopup="true" aria-expanded="false">
+          <span data-i18n="export_btn">Export this page</span> <span class="caret" aria-hidden="true">▾</span>
+        </button>
+        <div class="dropdown-menu" id="exportMenu" hidden>
+          <button class="menu-item" data-export="pdf"><strong>PDF</strong><small data-i18n="export_pdf_hint"></small></button>
+          <button class="menu-item" data-export="csv"><strong>CSV</strong><small data-i18n="export_csv_hint"></small></button>
+          <button class="menu-item" data-export="json"><strong>JSON</strong><small data-i18n="export_json_hint"></small></button>
+          <div class="pdf-panel" id="pdfPanel" hidden>
+            <label for="pdfCount" class="custom-title"><span data-i18n="pdf_count">Channels to export</span>: <output id="pdfCountOut">100</output></label>
+            <input type="range" id="pdfCount" min="1" max="100" step="1" value="100">
+            <div class="range-scale"><span>1</span><span>100</span></div>
+            <p class="custom-hint" id="pdfAvailable"></p>
+            <button class="theme-toggle" id="pdfGenerate" data-i18n="pdf_generate">Generate PDF</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="export-status" id="exportStatus" role="status" aria-live="polite"></div>
+
+    <div class="channels-container" id="channelsContainer">
+      <!-- channel cards get rendered here by app.js -->
+    </div>
+  </main>
+
+  <footer>
+    <div class="results-info" id="resultsInfo"></div>
+    <div class="pagination" id="pagination">
+      <!-- pagination buttons get rendered here too -->
+    </div>
+  </footer>
+
+  <!-- Filters popup (opened with the funnel next to the search box); the option lists are built by js/filters.js -->
+  <div class="filter-popup" id="filterPopup" hidden role="dialog" aria-modal="true" data-i18n-aria="filter_title">
+    <div class="filter-box">
+      <button class="credits-close filter-close" id="filterClose" type="button" data-i18n-aria="credits_close" data-i18n-title="credits_close">
+        <img src="assets/vanilla/close.png" alt=""><span class="glyph" aria-hidden="true">×</span>
+      </button>
+      <h2 class="filter-title" data-i18n="filter_title">Filters</h2>
+      <div class="filter-body">
+        <section class="f-section">
+          <h3 class="f-heading" data-i18n="filter_subs">Subscribers</h3>
+          <p class="f-hint" data-i18n="filter_subs_hint"></p>
+          <div class="f-grid" id="filterSubsGrid"></div>
+        </section>
+        <section class="f-section">
+          <h3 class="f-heading" data-i18n="filter_country">Country</h3>
+          <div class="f-grid" id="filterCountryGrid"></div>
+        </section>
+      </div>
+      <div class="filter-foot">
+        <span class="f-match" id="filterMatch" aria-live="polite"></span>
+        <button class="theme-toggle" id="filterReset" type="button" data-i18n="filter_reset">Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Corner buttons: same images in every theme, they only show at the bottom of the page -->
+  <div class="corner-buttons" id="cornerButtons">
+    <button class="corner-btn" id="creditsBtn" type="button" data-i18n-title="credits_btn" data-i18n-aria="credits_btn" aria-haspopup="dialog">
+      <img src="assets/vanilla/credits.png" alt="">
+    </button>
+    <a class="corner-btn" id="gdSiteBtn" href="https://geometrydash.com/" target="_blank" rel="noopener noreferrer" data-i18n-title="gd_site_btn" data-i18n-aria="gd_site_btn">
+      <img src="assets/vanilla/gd_circle.png" alt="">
+    </a>
+  </div>
+
+  <div class="credits-popup" id="creditsPopup" hidden role="dialog" aria-modal="true" data-i18n-aria="credits_btn">
+    <div class="credits-box">
+      <button class="credits-close" id="creditsClose" type="button" data-i18n-aria="credits_close" data-i18n-title="credits_close">
+        <img src="assets/vanilla/close.png" alt=""><span class="glyph" aria-hidden="true">×</span>
+      </button>
+
+      <section class="credits-page" data-page="0">
+        <h2 class="credits-header" data-i18n="credits_website">Website</h2>
+        <div class="credits-name">Dielth</div>
+        <div class="credits-links">
+          <a href="https://github.com/Dielth" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><img src="assets/vanilla/github.png" alt="GitHub"></a>
+        </div>
+      </section>
+
+      <section class="credits-page" data-page="1" data-vanilla-only hidden>
+        <h2 class="credits-header" data-i18n="credits_assets">Assets taken from GDColon websites</h2>
+        <div class="credits-name">Colon</div>
+        <img class="credits-icon" src="assets/vanilla/credits/colon.png" alt="">
+        <div class="credits-links">
+          <a href="https://youtube.com/channel/UCFDsxSlQXpLLpVScy2NmbcQ" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube"><img src="assets/vanilla/youtube.png" alt="YouTube"></a>
+          <a href="https://twitter.com/TheRealGDColon" target="_blank" rel="noopener noreferrer" title="Twitter" aria-label="Twitter"><img src="assets/vanilla/twitter.png" alt="Twitter"></a>
+          <a href="https://github.com/GDColon" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><img src="assets/vanilla/github.png" alt="GitHub"></a>
+        </div>
+      </section>
+
+      <section class="credits-page" data-page="2" data-vanilla-only hidden>
+        <h2 class="credits-header" data-i18n="credits_anims">Vanilla theme animations, thanks to</h2>
+        <div class="credits-name">HJfod</div>
+        <img class="credits-icon" src="assets/vanilla/credits/hjfod.png" alt="">
+        <div class="credits-links">
+          <a href="https://youtube.com/channel/UCqTA6JFpt6l4y0gz72AQswA" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube"><img src="assets/vanilla/youtube.png" alt="YouTube"></a>
+          <a href="https://twitter.com/hjfod" target="_blank" rel="noopener noreferrer" title="Twitter" aria-label="Twitter"><img src="assets/vanilla/twitter.png" alt="Twitter"></a>
+          <a href="https://twitch.tv/hjfod" target="_blank" rel="noopener noreferrer" title="Twitch" aria-label="Twitch"><img src="assets/vanilla/twitch.png" alt="Twitch"></a>
+          <a href="https://github.com/HJfod" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><img src="assets/vanilla/github.png" alt="GitHub"></a>
+        </div>
+      </section>
+
+      <section class="credits-page" data-page="3" data-vanilla-only hidden>
+        <h2 class="credits-header" data-i18n="credits_anims">Vanilla theme animations, thanks to</h2>
+        <div class="credits-name">BoomyBoomer</div>
+        <img class="credits-icon" src="assets/vanilla/credits/boomyboomer.png" alt="">
+        <div class="credits-links">
+          <a href="https://github.com/Boomyboomer123" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><img src="assets/vanilla/github.png" alt="GitHub"></a>
+        </div>
+      </section>
+
+      <section class="credits-page" data-page="4" hidden>
+        <h2 class="credits-header" data-i18n="credits_else">Everything Else</h2>
+        <div class="credits-name">RobTop</div>
+        <img class="credits-icon" src="assets/vanilla/credits/robtop.png" alt="">
+        <div class="credits-links">
+          <a href="https://www.youtube.com/channel/UCz_yk8mDSAnxJq0ar66L4sw" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube"><img src="assets/vanilla/youtube.png" alt="YouTube"></a>
+          <a href="https://twitter.com/RobTopGames" target="_blank" rel="noopener noreferrer" title="Twitter" aria-label="Twitter"><img src="assets/vanilla/twitter.png" alt="Twitter"></a>
+          <a href="https://www.twitch.tv/robtopgames" target="_blank" rel="noopener noreferrer" title="Twitch" aria-label="Twitch"><img src="assets/vanilla/twitch.png" alt="Twitch"></a>
+        </div>
+      </section>
+
+      <button class="credits-arrow credits-prev" id="creditsPrev" type="button" data-i18n-aria="credits_prev" data-i18n-title="credits_prev">
+        <img src="assets/vanilla/arrow-left.png" alt=""><span class="glyph" aria-hidden="true">←</span>
+      </button>
+      <button class="credits-arrow credits-next" id="creditsNext" type="button" data-i18n-aria="credits_next" data-i18n-title="credits_next">
+        <img src="assets/vanilla/arrow-right.png" alt=""><span class="glyph" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </div>
+
+  <button class="scroll-to-top" id="scrollToTop" data-i18n-aria="scroll_top" aria-label="Back to top">↑</button>
+
+  <script src="js/canales-index.js"></script>
+  <script src="js/blacklist.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="vendor/html2canvas.min.js"></script>
+  <script src="vendor/jspdf.umd.min.js"></script>
+  <script src="js/anim.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="app.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/theme-manager.js"></script>
+  <script src="js/credits.js"></script>
+  <script src="js/fontlogo-data.js"></script>
+  <script src="js/vanilla-title.js"></script>
+</body>
+</html>

@@ -1,0 +1,474 @@
+@charset "UTF-8";
+/*
+ * Styles for the new stuff (language, Black List, export, theme picker).
+ * Only uses the existing variables (--card-bg, --border-color, ...) so it picks up
+ * whatever theme is active. Doesn't touch styles.css rules.
+ */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.header-content { flex-wrap: wrap; gap: 0.75rem; }
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.lang-select { appearance: auto; }
+.lang-select option { background: var(--card-bg); color: var(--text-color); }
+
+.bl-toggle { display: inline-flex; align-items: center; gap: 0.5rem; letter-spacing: 0.04em; }
+.bl-state {
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background-color: var(--button-disabled);
+  font-size: 0.75rem;
+}
+.bl-toggle.on .bl-state { background-color: var(--accent-color); color: #fff; }
+
+/* Dropdown menus */
+.dropdown { position: relative; }
+.dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 260px;
+  max-width: min(92vw, 380px);
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 0.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  z-index: 1200;
+}
+.dropdown-menu[hidden] { display: none; }
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  background: transparent;
+  color: var(--text-color);
+  border: none;
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Minsk", sans-serif;
+  font-size: 0.95rem;
+  text-align: left;
+}
+.menu-item small { opacity: 0.65; font-size: 0.75rem; }
+.menu-item:hover { background-color: var(--card-hover); }
+.menu-item.active::before { content: "\2713 "; color: var(--accent-color); }
+.menu-item.active { display: block; }
+
+/* Search + export row */
+.search-row {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0 auto 2rem auto;
+  max-width: 760px;
+}
+.search-row .search-container { margin: 0; flex: 1 1 320px; max-width: 500px; }
+.export-dropdown { display: flex; }
+.export-btn { height: 100%; white-space: nowrap; }
+.export-status { text-align: center; font-size: 0.85rem; opacity: 0.85; margin: -1rem auto 1.25rem; max-width: 760px; min-height: 0; }
+.export-status:empty { display: none; }
+.export-status.error { color: var(--accent-color); opacity: 1; }
+
+.pdf-panel { padding: 0.5rem 0.75rem 0.75rem; border-top: 1px solid var(--border-color); margin-top: 0.4rem; }
+.pdf-panel[hidden], [hidden] { display: none; }
+.pdf-panel input[type="range"] { width: 100%; accent-color: var(--accent-color); margin: 0.4rem 0 0; }
+.range-scale { display: flex; justify-content: space-between; font-size: 0.7rem; opacity: 0.6; margin-bottom: 0.4rem; }
+.pdf-panel .theme-toggle { width: 100%; background-color: var(--accent-color); color: #fff; }
+
+.custom-title { display: block; font-size: 0.85rem; margin-bottom: 0.4rem; }
+.custom-hint { font-size: 0.72rem; opacity: 0.65; line-height: 1.4; margin: 0.4rem 0; }
+
+.results-info { font-size: 0.8rem; opacity: 0.7; margin-bottom: 0.75rem; }
+.results-info:empty { display: none; }
+
+/* Offscreen surface used to render the PDF (inherits the active theme) */
+.pdf-stage { position: fixed; left: -20000px; top: 0; pointer-events: none; }
+.pdf-page {
+  width: 1000px;
+  height: 1414px;
+  padding: 40px 48px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Minsk", sans-serif;
+  line-height: 1.6;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.pdf-page .pdf-head { margin-bottom: 8px; border-bottom: 1px solid var(--border-color); padding-bottom: 12px; }
+.pdf-page .pdf-head h1 { font-size: 2rem; }
+.pdf-page .pdf-meta { font-size: 0.8rem; opacity: 0.7; }
+.pdf-page .pdf-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 24px; align-content: start; }
+.pdf-page .pdf-foot { position: absolute; left: 48px; right: 48px; bottom: 20px; text-align: center; font-size: 0.75rem; opacity: 0.6; }
+.pdf-page .channel-card { transition: none; }
+.pdf-page .channel-avatar img { visibility: hidden; } /* drawn later on the canvas (see export.js) */
+.pdf-page .avatar-initial { font-family: "Neon", sans-serif; font-size: 1.8rem; color: var(--text-color); opacity: 0.7; }
+
+.channel-name, .channel-subscribers, .channel-origin { overflow-wrap: anywhere; }
+.dropdown-menu { max-height: calc(100vh - 140px); overflow-y: auto; }
+
+/* ---------- Tablet / small laptop ---------- */
+@media (max-width: 1024px) {
+  header { padding: 0.9rem 1.25rem; }
+  main { padding: 1.5rem 1.25rem; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  header { padding: 0.6rem 0.9rem; }
+  .header-content { gap: 0.5rem; }
+  .header-controls { width: 100%; justify-content: flex-start; gap: 0.4rem; }
+  .header-controls .theme-toggle { min-height: 40px; padding: 0.4rem 0.7rem; font-size: 0.85rem; }
+
+  /* Header menus go full width, right under the header */
+  #themeDropdown { position: static; }
+  #themeMenu { position: absolute; left: 0.5rem; right: 0.5rem; top: 100%; min-width: 0; max-width: none; max-height: calc(100vh - 110px); }
+
+  .search-row { flex-direction: column; align-items: stretch; gap: 0.6rem; margin-bottom: 1.25rem; max-width: none; }
+  .search-row .search-container { flex: 0 0 auto; width: 100%; max-width: none; }
+  .search-container input { min-height: 44px; }
+  .export-dropdown { width: 100%; }
+  .export-btn { width: 100%; justify-content: center; min-height: 44px; }
+  .export-dropdown .dropdown-menu { left: 0; right: 0; min-width: 0; max-width: none; }
+  .export-status { margin-top: -0.5rem; padding: 0 0.5rem; }
+
+  .menu-item { min-height: 44px; justify-content: center; }
+  .pdf-panel input[type="range"] { height: 32px; }
+
+  footer { padding: 1.25rem 0.75rem; }
+  .pagination { gap: 0.35rem; }
+  .pagination button { padding: 0.45rem 0.7rem; min-width: 38px; min-height: 40px; font-size: 0.85rem; }
+  .scroll-to-top { width: 44px; height: 44px; bottom: 1rem; right: 1rem; font-size: 1.3rem; }
+}
+
+/* ---------- Big phone / portrait tablet: 2 columns ---------- */
+@media (min-width: 560px) and (max-width: 768px) {
+  .channels-container { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- Tablet portrait: export menu doesn't need the full width ---------- */
+@media (min-width: 560px) and (max-width: 768px) {
+  .export-dropdown { width: auto; align-self: center; }
+  .export-dropdown .dropdown-menu { left: 50%; right: auto; transform: translateX(-50%); width: min(440px, 92vw); }
+  .export-btn { width: min(440px, 92vw); }
+}
+
+/* ---------- Small phone ---------- */
+@media (max-width: 400px) {
+  .header-controls .theme-toggle { padding: 0.35rem 0.55rem; font-size: 0.8rem; }
+  .bl-toggle { gap: 0.3rem; letter-spacing: 0; }
+  .pagination button { padding: 0.4rem 0.55rem; min-width: 34px; }
+  main { padding: 0.9rem 0.75rem; }
+}
+
+/* ---------- Very wide screens ---------- */
+@media (min-width: 1600px) {
+  .header-content, main { max-width: 1400px; }
+}
+
+/* ---------- Phone in landscape (not much height) ---------- */
+@media (max-height: 500px) {
+  header { position: relative; }
+}
+
+/* ---------- Corner buttons (Credits + GD site): always visible, same images in every theme ---------- */
+.corner-buttons {
+  position: fixed;
+  left: 2rem;
+  bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  z-index: 1000;
+  /* same entrance as the scroll-to-top button: fade in + slide up, only once we reach the bottom of the page */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+}
+.corner-buttons.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+.corner-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 3.2rem;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+.corner-btn img { height: 100%; width: auto; display: block; }
+.corner-btn:hover { transform: scale(1.1); }
+.corner-btn:active { transform: scale(0.95); }
+
+/* ---------- Credits popup (follows the active theme; Vanilla overrides in styles-vanilla.css) ---------- */
+.credits-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 1600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.55);
+}
+.credits-popup[hidden] { display: none; }
+.credits-box {
+  position: relative;
+  width: min(580px, 100%);
+  min-height: 300px;
+  padding: 1.6rem 4.2rem;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.credits-page { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 0.7rem; width: 100%; flex: 1 1 auto; align-self: stretch; } /* same top for every page so the title and name don't jump */
+.credits-page[hidden] { display: none; }
+.credits-header { font-size: 1.2rem; font-weight: bold; line-height: 1.2; margin: 0; min-height: 2.4em; display: flex; align-items: center; justify-content: center; text-wrap: balance; }
+.credits-name { font-size: 2.2rem; font-weight: bold; color: var(--accent-color); line-height: 1.1; }
+.credits-icon { height: 4.2rem; width: auto; }
+.credits-links { display: flex; align-items: center; justify-content: center; gap: 0.8rem; margin-top: 0.4rem; }
+.credits-links a { display: inline-flex; height: 3rem; transition: transform 0.12s ease; }
+.credits-links a:hover { transform: scale(1.1); }
+.credits-links img { height: 100%; width: auto; display: block; }
+
+.credits-close, .credits-arrow {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+  color: var(--text-color);
+  background-color: var(--button-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  width: 2.4rem;
+  height: 2.4rem;
+  font-size: 1.3rem;
+  line-height: 1;
+}
+.credits-close:hover, .credits-arrow:hover { background-color: var(--button-hover); }
+.credits-close { top: -0.8rem; left: -0.8rem; }
+.credits-arrow { top: 50%; transform: translateY(-50%); }
+.credits-prev { left: 0.8rem; }
+.credits-next { right: 0.8rem; }
+.credits-close img, .credits-arrow img { display: none; } /* the GD images are only used by Vanilla */
+
+@media (max-width: 768px) {
+  .corner-buttons { left: 1rem; bottom: 1rem; gap: 0.5rem; }
+  .corner-btn { height: 2.8rem; }
+  .credits-box { padding: 1.4rem 3.4rem; min-height: 280px; }
+  .credits-name { font-size: 1.9rem; }
+  .credits-prev { left: 0.4rem; }
+  .credits-next { right: 0.4rem; }
+}
+/* On tablet/phone the pagination can run under the left corner buttons, so leave room at the end of the page */
+@media (max-width: 1100px) {
+  footer { padding-bottom: 5rem; }
+}
+/* tablets: the corner buttons sit 2rem from the bottom, so the pagination (wider in Spanish) needs more room below */
+@media (min-width: 769px) and (max-width: 1100px) {
+  footer { padding-bottom: 7rem; }
+}
+
+/* ---------- Light/Dark: SVG arrows (masks, so they take the theme's text color) ---------- */
+/* Previous / Next: rounded triangle, the left one is just flipped */
+html[data-theme="light"] .nav-arrow,
+html[data-theme="dark"] .nav-arrow {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin: 0 0.1em;
+  vertical-align: -0.12em;
+  overflow: hidden;
+  color: transparent; /* hides the ← → characters */
+  background-color: var(--text-color);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 4.5 L19 12 L6.5 19.5 Z' fill='black' stroke='black' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 4.5 L19 12 L6.5 19.5 Z' fill='black' stroke='black' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+html[data-theme="light"] .nav-arrow-left,
+html[data-theme="dark"] .nav-arrow-left { transform: scaleX(-1); }
+
+/* Credits popup arrows (Light/Dark): the same rounded triangle as Previous / Next, the left one flipped */
+html[data-theme="light"] .credits-arrow .glyph,
+html[data-theme="dark"] .credits-arrow .glyph { display: none; }
+html[data-theme="light"] .credits-arrow::before,
+html[data-theme="dark"] .credits-arrow::before {
+  content: "";
+  width: 1rem;
+  height: 1rem;
+  background-color: var(--text-color);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 4.5 L19 12 L6.5 19.5 Z' fill='black' stroke='black' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 4.5 L19 12 L6.5 19.5 Z' fill='black' stroke='black' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+html[data-theme="light"] .credits-prev::before,
+html[data-theme="dark"] .credits-prev::before { transform: scaleX(-1); }
+
+/* Back to top: outlined arrowhead instead of the ↑ character */
+html[data-theme="light"] .scroll-to-top,
+html[data-theme="dark"] .scroll-to-top { font-size: 0; }
+html[data-theme="light"] .scroll-to-top::before,
+html[data-theme="dark"] .scroll-to-top::before {
+  content: "";
+  width: 1.55rem;
+  height: 1.55rem;
+  background-color: var(--text-color);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 21 L12 3.5 L19 21 L12 16 Z' fill='none' stroke='black' stroke-width='2.6' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 21 L12 3.5 L19 21 L12 16 Z' fill='none' stroke='black' stroke-width='2.6' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* ---------- Filters: funnel button next to the search box + popup (Light/Dark look; Vanilla overrides) ---------- */
+.search-container { display: flex; align-items: center; gap: 0.5rem; }
+.search-container input { flex: 1; min-width: 0; width: auto; }
+
+.filter-btn {
+  position: relative;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  padding: 0;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.filter-btn:hover { background-color: var(--card-hover); }
+.filter-btn.active { color: var(--accent-color); border-color: var(--accent-color); }
+.filter-btn .funnel { width: 1.3rem; height: 1.3rem; }
+.filter-badge {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  min-width: 1.25rem;
+  height: 1.25rem;
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  background-color: var(--accent-color);
+  color: #fff;
+  font-size: 0.7rem;
+  line-height: 1.25rem;
+  text-align: center;
+}
+.filter-badge[hidden] { display: none; }
+
+.filter-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 1600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.55);
+}
+.filter-popup[hidden] { display: none; }
+.filter-box {
+  position: relative;
+  width: min(780px, 100%);
+  max-height: min(88vh, 720px);
+  display: flex;
+  flex-direction: column;
+  padding: 1.2rem 1.4rem 1rem;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+.filter-title { text-align: center; font-size: 1.5rem; margin: 0 0 0.6rem; line-height: 1.2; }
+.filter-body { flex: 1 1 auto; overflow-y: auto; padding: 0 0.2rem; }
+.f-section { margin-bottom: 1.1rem; }
+.f-heading { font-size: 1rem; margin: 0.4rem 0 0.2rem; }
+.f-hint { font-size: 0.75rem; opacity: 0.65; margin: 0 0 0.5rem; line-height: 1.4; }
+.f-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.3rem 0.6rem; }
+.f-opt {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+  padding: 0.3rem 0.25rem;
+  background: none;
+  border: 0;
+  border-radius: 8px;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.f-opt:hover { background-color: var(--card-hover); }
+.f-label { flex: 1; min-width: 0; font-size: 0.9rem; overflow-wrap: anywhere; }
+.f-count { font-size: 0.72rem; opacity: 0.6; }
+.filter-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.6rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--border-color);
+}
+.f-match { font-size: 0.85rem; opacity: 0.85; }
+
+/* Toggle (Light/Dark): black pill with a white knob; the knob carries a check when on and a cross when off */
+.f-box { flex: 0 0 auto; display: inline-flex; width: 2.6rem; height: 1.4rem; }
+.f-tg { width: 100%; height: 100%; overflow: visible; }
+.tg-pill { fill: var(--text-color); }
+.tg-knob { transition: transform 0.2s ease; }
+.tg-knob circle { fill: var(--card-bg); }
+.tg-knob path { fill: none; stroke: var(--text-color); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.tg-check { display: none; }
+.f-opt[aria-checked="true"] .tg-knob { transform: translateX(24px); }
+.f-opt[aria-checked="true"] .tg-check { display: block; }
+.f-opt[aria-checked="true"] .tg-x { display: none; }
+/* blocked: no channels left with the current selection */
+.f-opt:disabled { opacity: 0.35; cursor: not-allowed; }
+.f-opt:disabled:hover { background: none; }
+.f-opt:focus-visible, .filter-btn:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 2px; }
+
+@media (max-width: 768px) {
+  .f-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filter-box { padding: 1rem 0.9rem 0.8rem; }
+  .filter-btn { width: 2.7rem; height: 2.7rem; }
+}
+@media (max-width: 420px) {
+  .f-grid { grid-template-columns: minmax(0, 1fr); }
+  #filterSubsGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } /* short labels, two columns save a lot of scrolling */
+}
+
+/* animations on/off switch: only Vanilla shows it (styles-vanilla.css) */
+.anim-toggle { display: none; }
