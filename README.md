@@ -186,6 +186,9 @@ In `styles.css`, adjust the CSS variables in `:root` and `html[data-theme="dark"
 **How were the channels chosen?**
 With an objective, stats-first approach: the directory collects Geometry Dash channels and shows their subscribers and country. Nobody was added or left out because of personal taste.
 
+**How often is the data updated?**
+Preferably every 2 weeks, though it can vary. For now `js/canales-index.js` is refreshed by a Python script that updates every channel from a spreadsheet/CSV.
+
 **Can more channels be added?**
 Yes. The list can grow, as long as the channels are added with that same objective, stats-based criteria.
 
