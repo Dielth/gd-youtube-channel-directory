@@ -50,7 +50,7 @@ Proyecto-GD-YoutubeStats/
 │   ├── jspdf.umd.min.js      # Generación del PDF
 │   └── html2canvas.min.js    # Captura de la página para el PDF
 ├── assets/
-│   └── vanilla/              # Texturas, iconos, imágenes sociales y fuentes de Vanilla (.woff2: Pusab, Oxygene, Helvetica)
+│   └── vanilla/              # Texturas, iconos, imágenes sociales y fuentes de Vanilla (.woff2)
 │       ├── logo/             # Páginas de la fuente bitmap del título
 │       ├── credits/          # Iconos de créditos (Colon, HJfod, BoomyBoomer, RobTop)
 │       └── not-used/         # Fuentes originales .otf/.ttf (el CSS carga las .woff2)

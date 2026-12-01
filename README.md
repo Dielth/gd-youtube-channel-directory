@@ -50,7 +50,7 @@ Proyecto-GD-YoutubeStats/
 │   ├── jspdf.umd.min.js      # PDF generation
 │   └── html2canvas.min.js    # Page capture for the PDF
 ├── assets/
-│   └── vanilla/              # Vanilla textures, icons, social images and fonts (.woff2: Pusab, Oxygene, Helvetica)
+│   └── vanilla/              # Vanilla textures, icons, social images and fonts (.woff2)
 │       ├── logo/             # Bitmap font pages for the title
 │       ├── credits/          # Credit icons (Colon, HJfod, BoomyBoomer, RobTop)
 │       └── not-used/         # Original .otf/.ttf fonts (the CSS loads the .woff2 ones)
