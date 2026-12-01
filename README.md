@@ -198,6 +198,9 @@ Probably because the channel hasn't been added yet, or because it is one of the 
 **What does the BLACK LIST do exactly?**
 It is a visual filter only: it hides the listed channels but never deletes data. You can turn it off at any time with the switch in the header (the choice is remembered), and the list itself lives in `BLACKLIST_NAMES` in `js/blacklist.js`.
 
+**Why don't all the images show up right away?**
+Each page loads around 100 avatars from the internet, so on the first visit they appear a few at a time instead of all at once. It's normal and gets faster after that, because your browser keeps them. If the PDF is generated while some images are still loading, those ones can come out missing: wait a few seconds and try again. If one avatar never shows up, its file name probably doesn't match the channel name exactly (the hosted site tells upper and lower case apart); `tools/check_avatars.py` finds those.
+
 **Why does my PDF show initials instead of avatars?**
 That only happens when `index.html` is opened by double-click (`file://`), because the browser blocks reading the images. On the hosted site, or through a local server, the PDF includes the real avatars.
 

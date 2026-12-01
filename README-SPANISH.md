@@ -198,6 +198,9 @@ Probablemente porque el canal todavía no se ha añadido, o porque es uno de los
 **¿Qué hace exactamente la BLACK LIST?**
 Es solo un filtro visual: oculta los canales de la lista pero nunca borra datos. Puedes apagarla cuando quieras con el interruptor de la cabecera (la elección se recuerda), y la lista en sí está en `BLACKLIST_NAMES` dentro de `js/blacklist.js`.
 
+**¿Por qué no todas las imágenes aparecen de inmediato?**
+Cada página carga unos 100 avatares desde internet, así que en la primera visita aparecen de a pocos y no todos a la vez. Es normal y mejora después, porque tu navegador los guarda. Si generas el PDF mientras todavía cargan algunas imágenes, esas pueden salir vacías: espera unos segundos y vuelve a intentarlo. Si un avatar nunca aparece, lo más probable es que el nombre de su archivo no coincida exactamente con el del canal (el sitio publicado distingue mayúsculas de minúsculas); `tools/check_avatars.py` los encuentra.
+
 **¿Por qué mi PDF muestra iniciales en vez de avatares?**
 Solo pasa cuando `index.html` se abre con doble clic (`file://`), porque el navegador bloquea la lectura de las imágenes. En el sitio publicado, o a través de un servidor local, el PDF incluye los avatares reales.
 
