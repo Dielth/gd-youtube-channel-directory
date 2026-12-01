@@ -204,8 +204,12 @@
 
   <button class="scroll-to-top" id="scrollToTop" data-i18n-aria="scroll_top" aria-label="Back to top">↑</button>
 
-  <script src="js/canales-index.js"></script>
-  <script src="js/blacklist.js"></script>
+  <!-- The channel data and the BLACK LIST are fetched with a fresh "?v=" on every load, so a stale browser cache can never show channels that were removed or hidden -->
+  <script>
+    ['js/canales-index.js', 'js/blacklist.js'].forEach(function (src) {
+      document.write('<script src="' + src + '?v=' + Date.now() + '"><\/script>');
+    });
+  </script>
   <script src="js/i18n.js"></script>
   <!-- PDF libraries are only needed when you click Generate, so they load in the background (defer) instead of blocking the title -->
   <script defer src="vendor/html2canvas.min.js"></script>
