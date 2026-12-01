@@ -226,5 +226,6 @@ Desarrollado como aplicación SPA con HTML, CSS y JavaScript Vanilla, enfocado e
 Scripts pequeños de Python 3 usados al construir el proyecto. La app no los necesita; se ejecutan desde cualquier carpeta con `python tools/<nombre>.py` (encuentran solos la carpeta del proyecto).
 
 - `check_readme_tree.py`: compara el árbol de carpetas de ambos README con los archivos reales y lista lo que falta. Útil tras añadir o quitar archivos.
+- `check_avatars.py`: comprueba que cada canal tenga su `pfp/avatars/<nombreCanal>.jpg` con el nombre exactamente igual (mayúsculas incluidas, porque GitHub Pages distingue y Windows no). Ejecútalo después de añadir canales o avatares.
 - `scan_js_comments.py`: busca restos de español en los comentarios de `app.js` y `js/*.js`.
 - `translate_comments_root.py` / `translate_comments_js.py`: traducen comentarios de español a inglés a partir de una lista de pares de texto exacto. Los pares ya están aplicados, así que ahora solo imprimen `MISSING`; se dejan como plantillas (edita los pares para reutilizarlos).

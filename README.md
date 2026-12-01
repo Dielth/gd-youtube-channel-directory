@@ -226,5 +226,6 @@ Built as an SPA with HTML, CSS and Vanilla JavaScript, focused on performance, a
 Small Python 3 scripts used while building the project. The app doesn't need them; run any of them from anywhere with `python tools/<name>.py` (they find the project folder by themselves).
 
 - `check_readme_tree.py`: compares the folder tree in both READMEs with the real files and lists what's missing. Handy after adding or removing files.
+- `check_avatars.py`: checks that every channel has a `pfp/avatars/<nombreCanal>.jpg` with the exact same name (case included, since GitHub Pages is case-sensitive and Windows is not). Run it after adding channels or avatars.
 - `scan_js_comments.py`: looks for leftover Spanish in the comments of `app.js` and `js/*.js`.
 - `translate_comments_root.py` / `translate_comments_js.py`: translate comments from Spanish to English from a list of exact text pairs. The pairs are already applied, so they just print `MISSING` now; they're kept as templates (edit the pairs to reuse them).
