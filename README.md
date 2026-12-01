@@ -196,7 +196,7 @@ Yes. The list can grow, as long as the channels are added with that same objecti
 Because every creator is treated equally. If you'd rather not see someone, just turn the **BLACK LIST** switch on: the creators on that list are hidden from the search, the pagination, the cards and the exports. It is on by default, so you only have to leave it as it is.
 
 **Why isn't my favorite creator listed?**
-Probably because the channel hasn't been added yet, or because it is one of the publicly known controversial cases in the community. Not being listed is not a judgment about anyone.
+There are two possible reasons. Either the channel hasn't been added yet, or it is in the directory but hidden by the **BLACK LIST**, which is on by default. If you'd like to see everyone, turn the BLACK LIST switch off: it's your choice, and the filter is only a visual option, not an opinion or a judgment about anyone. Being hidden, or not being listed, says nothing about a creator, and being listed is not an endorsement either.
 
 **What does the BLACK LIST do exactly?**
 It is a visual filter only: it hides the listed channels but never deletes data. You can turn it off at any time with the switch in the header (the choice is remembered), and the list itself lives in `BLACKLIST_NAMES` in `js/blacklist.js`.

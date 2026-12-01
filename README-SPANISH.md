@@ -196,7 +196,7 @@ Sí. La lista puede crecer, siempre que los canales se añadan con ese mismo cri
 Porque todos los creadores se tratan por igual. Si prefieres no ver a alguien, activa el interruptor de **BLACK LIST**: los creadores de esa lista se ocultan de la búsqueda, la paginación, las tarjetas y las exportaciones. Viene activado por defecto, así que basta con dejarlo como está.
 
 **¿Por qué no aparece mi creador favorito?**
-Probablemente porque el canal todavía no se ha añadido, o porque es uno de los casos polémicos de conocimiento público en la comunidad. No aparecer no es un juicio sobre nadie.
+Hay dos posibles razones. O el canal todavía no se ha añadido, o está en el directorio pero oculto por la **BLACK LIST**, que viene activada por defecto. Si quieres ver a todos, apaga el interruptor de la BLACK LIST: es decisión tuya, y el filtro es solo una opción visual, no una opinión ni un juicio sobre nadie. Estar oculto, o no estar en la lista, no dice nada sobre un creador, y aparecer tampoco es un respaldo.
 
 **¿Qué hace exactamente la BLACK LIST?**
 Es solo un filtro visual: oculta los canales de la lista pero nunca borra datos. Puedes apagarla cuando quieras con el interruptor de la cabecera (la elección se recuerda), y la lista en sí está en `BLACKLIST_NAMES` dentro de `js/blacklist.js`.
