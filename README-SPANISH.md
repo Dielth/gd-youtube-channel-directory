@@ -30,7 +30,7 @@ Este directorio es una **lista basada en estadísticas**, no un ranking de quié
 - [Preguntas frecuentes](#-preguntas-frecuentes)
 - [Licencia](#licencia)
 - [Desarrollo](#desarrollo)
-- [Ampliaciones (idioma, Black List, exportación, tema personalizado)](#ampliaciones-idioma-black-list-exportación-tema-personalizado)
+- [Ampliaciones (idioma, Black List, exportación, temas)](#ampliaciones-idioma-black-list-exportación-temas)
 - [Scripts de ayuda (`tools/`)](#scripts-de-ayuda-tools)
 
 ## Características Principales
@@ -38,7 +38,7 @@ Este directorio es una **lista basada en estadísticas**, no un ranking de quié
 - **Directorio de canales**: Listado completo de canales de YouTube de Geometry Dash con información detallada
 - **Búsqueda en tiempo real**: Filtrado por nombre del canal (el país tiene su propio filtro)
 - **Paginación inteligente**: Sistema de paginación de 100 elementos por página que se adapta a los resultados de búsqueda
-- **Modo oscuro/claro**: Cambio de tema manual con detección automática de preferencia del sistema
+- **Tres temas**: Vanilla (estética de Geometry Dash, el predeterminado), claro y oscuro, a elegir desde la cabecera
 - **Avatares circulares**: Integración profesional de avatares de perfil con diseño moderno
 - **Diseño responsive**: Interfaz adaptable a dispositivos móviles y de escritorio
 - **Scroll suave**: Navegación fluida con botón de volver al inicio
@@ -89,7 +89,7 @@ Proyecto-GD-YoutubeStats/
 
 - **HTML5**: Estructura semántica
 - **CSS3**: Variables CSS, Grid, Flexbox, transiciones
-- **JavaScript Vanilla**: Sin frameworks ni librerías externas
+- **JavaScript Vanilla**: Sin frameworks; las únicas librerías son `jsPDF` y `html2canvas` (incluidas en `vendor/`) para exportar a PDF
 - **Fuentes Web**: Neon.woff2 y Minsk-regular.woff
 
 ## Instalación y Ejecución
@@ -115,10 +115,11 @@ Proyecto-GD-YoutubeStats/
 - Scroll suave al cambiar de página
 
 ### 3. Sistema de Temas
+- **Vanilla** (predeterminado): estética de Geometry Dash
 - **Modo claro**: Colores claros para ambientes iluminados
 - **Modo oscuro**: Colores oscuros para ambientes con poca luz
-- **Detección automática**: Respeta la preferencia del sistema operativo
-- **Cambio manual**: Botón para alternar entre temas
+- **Elección recordada**: La página arranca en Vanilla hasta que elijas otro tema
+- **Cambio manual**: Menú "Cambiar Tema" en la cabecera
 - **Transiciones suaves**: Cambios de color fluidos (0.3s ease)
 
 ### 4. Avatares de Canales
@@ -191,7 +192,7 @@ En `styles.css`, ajustar las variables CSS en `:root` y `html[data-theme="dark"]
 - Los avatares se cargan desde `pfp/avatars/` con formato `.jpg`
 - El nombre del archivo debe coincidir exactamente con `nombreCanal`
 - La aplicación funciona sin servidor local (protocolo file://)
-- No utiliza dependencias externas ni frameworks
+- Sin frameworks y sin nada que instalar: las dos librerías del PDF vienen en `vendor/`
 - Compatible con navegadores modernos que soportan ES6+
 
 ## Uso
@@ -237,7 +238,7 @@ Este proyecto es un directorio informativo de canales de YouTube. Los datos y av
 Desarrollado como aplicación SPA con HTML, CSS y JavaScript Vanilla, enfocado en rendimiento, accesibilidad y experiencia de usuario.
 
 
-## Ampliaciones (idioma, Black List, exportación, tema personalizado)
+## Ampliaciones (idioma, Black List, exportación, temas)
 
 - **Idioma** (`js/i18n.js`): selector English (por defecto) / Русский / Español. Traduce la interfaz y el campo `origen`; nombres de canal, enlaces y datos no se tocan. Se guarda en `localStorage` (`gd_lang`).
 - **BLACK LIST** (`js/blacklist.js`): lista editable en `BLACKLIST_NAMES` (se compara con `nombreCanal`, sin importar mayúsculas/acentos/espacios). Interruptor global en la cabecera (activada por defecto, guardado en `gd_blacklist_enabled`). Filtra de forma solo visual: búsqueda, paginación, tarjetas y exportaciones; `CANALES_INDEX` nunca se modifica.

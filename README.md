@@ -38,7 +38,7 @@ This directory is a **statistics-based list**, not a ranking of who is "good" or
 - **Directory of channels**: Full list of Geometry Dash YouTube channels with detailed information
 - **Real-time search**: Filter by channel name (the country has its own filter)
 - **Smart pagination**: 100 items per page, adapting to the search results
-- **Dark/light mode**: Manual theme switching with automatic detection of the system preference
+- **Three themes**: Vanilla (Geometry Dash look, the default), Light and Dark, picked from the header
 - **Circular avatars**: Professional integration of profile pictures with a modern design
 - **Responsive design**: Interface adapted to mobile and desktop devices
 - **Smooth scrolling**: Fluid navigation with a back-to-top button
@@ -89,7 +89,7 @@ Proyecto-GD-YoutubeStats/
 
 - **HTML5**: Semantic structure
 - **CSS3**: CSS variables, Grid, Flexbox, transitions
-- **Vanilla JavaScript**: No frameworks or external libraries
+- **Vanilla JavaScript**: No frameworks; the only libraries are `jsPDF` and `html2canvas` (bundled in `vendor/`) for the PDF export
 - **Web Fonts**: Neon.woff2 and Minsk-regular.woff
 
 ## Installation and Running
@@ -115,10 +115,11 @@ Proyecto-GD-YoutubeStats/
 - Smooth scroll when changing page
 
 ### 3. Theme System
+- **Vanilla** (default): Geometry Dash look
 - **Light mode**: Light colors for bright environments
 - **Dark mode**: Dark colors for low-light environments
-- **Automatic detection**: Respects the operating system preference
-- **Manual switching**: Button to toggle between themes
+- **Remembered choice**: The page starts in Vanilla until you pick another theme
+- **Manual switching**: "Change Theme" menu in the header
 - **Smooth transitions**: Fluid color changes (0.3s ease)
 
 ### 4. Channel Avatars
@@ -191,7 +192,7 @@ In `styles.css`, adjust the CSS variables in `:root` and `html[data-theme="dark"
 - Avatars are loaded from `pfp/avatars/` in `.jpg` format
 - The file name must match `nombreCanal` exactly
 - The application works without a local server (file:// protocol)
-- It uses no external dependencies or frameworks
+- No frameworks and nothing to install: the two PDF libraries are included in `vendor/`
 - Compatible with modern browsers that support ES6+
 
 ## Usage
@@ -246,7 +247,7 @@ Built as an SPA with HTML, CSS and Vanilla JavaScript, focused on performance, a
 - **Credits** (`js/credits.js`): two buttons in the bottom-left corner in every theme; they fade in (sliding up) when you reach the bottom of the page and fade out when you leave it. Credits opens a popup with Dielth (website, GitHub), Colon (Vanilla assets; YouTube, Twitter, GitHub), [HJfod](https://github.com/HJfod) (animations; YouTube, Twitter, Twitch, GitHub), [BoomyBoomer](https://github.com/Boomyboomer123) (animations; GitHub), [Asterveila](https://packgenweb.pages.dev/) (GD.css; website, YouTube, Twitter, GitHub) and RobTop (everything else; YouTube, Twitter, Twitch), each with their icon from `assets/vanilla/credits/`. Colon, HJfod, BoomyBoomer and Asterveila only show up in Vanilla. It has prev/next arrows, Esc and backdrop to close; the GD button opens https://geometrydash.com/. The popup follows the active theme; in Vanilla it uses the GD brown box, close button and arrows. The social buttons use the Vanilla images in every theme.
 - **GD.css bits** (Vanilla only, end of `styles-vanilla.css`): the button press bounce, the popup bounce, the gold font on the Filters and Credits titles, the CSS-drawn boxes (cards, popups, dropdowns) and the pink arrows are adapted from [GD.css by Asterveila](https://packgenweb.pages.dev/). The press bounce follows the Animations switch. The old PNG versions of the boxes and arrows are commented out with `[PNG-OFF]`.
 - **Filters** (`js/filters.js`): funnel button to the left of the search box (Vanilla, Light and Dark). It opens a popup with checks for subscriber milestones (<10K, 10K, 20K, 50K, 100K, 250K, 500K, 750K, +1M; each one goes up to the next) and for the country (names shown in the current language, "not specified" last). Inside a group the checks are OR'd, the two groups are AND'd, and an empty group doesn't filter. Options that can't combine with what is already checked get blocked (greyed out) and the counts follow the other group's selection, so you only reach combinations that have channels. It plugs into the same visible list as search and the BLACK LIST, so pagination and the exports follow it. Vanilla uses the GD check images (`check-on/off.png`); Light and Dark use a black pill toggle with a check/cross knob.
-- **Menu animations** (Vanilla only, `js/anim.js` + `styles-vanilla.css`): after HJfod's Fod's Menu Animations for Geode and BoomyBoomer's Menu Animations texture pack (both credited in the Credits popup): the language select, BLACK LIST, theme button, filter button, search box and export button start at scale 0, spin in with a back-out one after the other and then give a small pulse; the channel cards do the same in a cascade (alternating direction, replayed when you change page or filter). Popups and dropdowns pop in, the filter options spin in one by one and the corner buttons overshoot. A check switch ("Animations", right next to the theme button, only visible in Vanilla) turns them on/off and remembers the choice (`gd_anim`). The OS "reduce motion" setting is ignored on purpose (they're short, decorative, and only in Vanilla).
+- **Menu animations** (Vanilla only, `js/anim.js` + `styles-vanilla.css`): after Fod's Menu Animations by HJfod (for Geode) and BoomyBoomer's Menu Animations texture pack (both credited in the Credits popup): the language select, BLACK LIST, theme button, filter button, search box and export button start at scale 0, spin in with a back-out one after the other and then give a small pulse; the channel cards do the same in a cascade (alternating direction, replayed when you change page or filter). Popups and dropdowns pop in, the filter options spin in one by one and the corner buttons overshoot. A check switch ("Animations", right next to the theme button, only visible in Vanilla) turns them on/off and remembers the choice (`gd_anim`). The OS "reduce motion" setting is ignored on purpose (they're short, decorative, and only in Vanilla).
 - New styles in `styles-features.css`.
 
 ## Helper scripts (`tools/`)
