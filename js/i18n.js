@@ -57,6 +57,7 @@
       credits_website: 'Website',
       credits_assets: 'Vanilla theme assets, thanks to',
       credits_anims: 'Vanilla theme animations, thanks to',
+      credits_ui: 'Vanilla theme UI (GD.css), thanks to',
       credits_else: 'Everything Else',
       anim_label: 'Animations',
       anim_title_on: 'Animations are ON: click to turn them off',
@@ -117,6 +118,7 @@
       credits_website: 'Веб-сайт',
       credits_assets: 'Ресурсы темы Vanilla — спасибо',
       credits_anims: 'Анимации темы Vanilla — спасибо',
+      credits_ui: 'Интерфейс темы Vanilla (GD.css) — спасибо',
       credits_else: 'Всё остальное',
       anim_label: 'Анимации',
       anim_title_on: 'Анимации включены: нажмите, чтобы выключить',
@@ -177,6 +179,7 @@
       credits_website: 'Sitio web',
       credits_assets: 'Recursos del tema Vanilla, gracias a',
       credits_anims: 'Animaciones del tema Vanilla, gracias a',
+      credits_ui: 'Interfaz del tema Vanilla (GD.css), gracias a',
       credits_else: 'Todo lo demás',
       anim_label: 'Animaciones',
       anim_title_on: 'Las animaciones están activadas: pulsa para desactivarlas',
@@ -271,7 +274,7 @@
   function applyStatic() {
     document.documentElement.lang = lang;
     document.title = t('page_title');
-    document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); if (el.dataset.text !== undefined) el.dataset.text = el.textContent; }); // data-text feeds the gold font
     document.querySelectorAll('[data-i18n-placeholder]').forEach(el => { el.placeholder = t(el.dataset.i18nPlaceholder); });
     document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
     document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.dataset.i18nTitle); });

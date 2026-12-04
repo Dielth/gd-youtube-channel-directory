@@ -1,0 +1,19 @@
+<!-- Arrow adapted from GD.css by Asterveila (https://packgenweb.pages.dev/) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="22 18 58 68" width="116" height="136">
+  <defs>
+    <linearGradient id="t" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffc8ff"/><stop offset="1" stop-color="#ff91ff"/></linearGradient>
+    <linearGradient id="b" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffa3ff"/><stop offset="1" stop-color="#ea6eff"/></linearGradient>
+    <clipPath id="shape"><polygon points="71,50 29,26 29,74"/></clipPath>
+    <clipPath id="low"><rect x="0" y="50" width="100" height="50"/></clipPath>
+  </defs>
+  <g stroke-linejoin="round">
+    <polygon points="71,50 29,26 29,74" transform="translate(2.2 4)" fill="#000" stroke="#000" stroke-width="9.8" opacity="0.3"/>
+    <polygon points="71,50 29,26 29,74" fill="#fff" stroke="#fff" stroke-width="9.8"/>
+    <polygon points="71,50 29,26 29,74" fill="#000" stroke="#000" stroke-width="5.8"/>
+  </g>
+  <g clip-path="url(#shape)">
+    <rect x="0" y="0" width="100" height="50" fill="url(#t)"/>
+    <rect x="0" y="50" width="100" height="50" fill="#8646b8"/>
+    <g clip-path="url(#low)"><polygon points="71,50 29,26 29,74" transform="translate(0 -4)" fill="url(#b)"/></g>
+  </g>
+</svg>

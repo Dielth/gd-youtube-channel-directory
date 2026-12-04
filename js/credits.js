@@ -1,5 +1,5 @@
 /*
- * Credits popup: pages for Dielth, Colon, HJfod and BoomyBoomer (Vanilla only) and RobTop, with prev/next arrows.
+ * Credits popup: pages for Dielth, Colon, HJfod, BoomyBoomer and Asterveila (Vanilla only) and RobTop, with prev/next arrows.
  * The two corner buttons show up at the bottom of the page; the popup adapts to the active theme (see styles-features.css / styles-vanilla.css).
  */
 (function () {
@@ -16,7 +16,7 @@
   let pages = allPages;
   let current = 0;
 
-  // Vanilla-only credits (Colon's assets, HJfod and BoomyBoomer's animations) are only shown while that theme is active
+  // Vanilla-only credits (Colon's assets, HJfod and BoomyBoomer's animations, Asterveila's GD.css) are only shown while that theme is active
   function refreshPages() {
     const vanilla = document.documentElement.dataset.theme === 'vanilla';
     pages = allPages.filter(p => vanilla || !p.hasAttribute('data-vanilla-only'));
