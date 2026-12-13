@@ -22,9 +22,7 @@ This directory is a **statistics-based list**, not a ranking of who is "good" or
 - [Technologies Used](#technologies-used)
 - [Installation and Running](#installation-and-running)
 - [Detailed Features](#detailed-features)
-- [CSS Variables](#css-variables)
 - [Channel Data](#channel-data)
-- [Customization](#customization)
 - [Important Notes](#important-notes)
 - [Usage](#usage)
 - [FAQ](#-faq)
@@ -136,28 +134,6 @@ Proyecto-GD-YoutubeStats/
 - **Fixed header**: Navigation always visible
 - **Scroll-to-top button**: Appears when scrolling down
 
-## CSS Variables
-
-The project uses CSS variables to make theme changes easy:
-
-```css
-:root, html[data-theme="light"] {
-  --bg-color: #ffffff;
-  --text-color: #1a1a1a;
-  --card-bg: #f5f5f5;
-  --button-bg: #e0e0e0;
-  --accent-color: #ff0000;
-}
-
-html[data-theme="dark"] {
-  --bg-color: #121212;
-  --text-color: #ffffff;
-  --card-bg: #1e1e1e;
-  --button-bg: #2a2a2a;
-  --accent-color: #ff4444;
-}
-```
-
 ## Channel Data
 
 Each channel contains the following information:
@@ -166,26 +142,6 @@ Each channel contains the following information:
 - `suscriptores`: Number of subscribers
 - `origen`: Country of origin
 - `link`: Direct link to the channel
-
-## Customization
-
-### Change avatar size
-In `styles.css`, edit:
-```css
-.channel-avatar {
-  width: 72px;  /* Change this value */
-  height: 72px; /* Change this value */
-}
-```
-
-### Change items per page
-In `app.js`, edit:
-```javascript
-const ITEMS_PER_PAGE = 100; // Change this value
-```
-
-### Modify theme colors
-In `styles.css`, adjust the CSS variables in `:root` and `html[data-theme="dark"]`
 
 ## Important Notes
 

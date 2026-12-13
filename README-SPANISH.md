@@ -22,9 +22,7 @@ Este directorio es una **lista basada en estadísticas**, no un ranking de quié
 - [Tecnologías Utilizadas](#tecnologías-utilizadas)
 - [Instalación y Ejecución](#instalación-y-ejecución)
 - [Funcionalidades Detalladas](#funcionalidades-detalladas)
-- [Variables CSS](#variables-css)
 - [Datos de los Canales](#datos-de-los-canales)
-- [Personalización](#personalización)
 - [Notas Importantes](#notas-importantes)
 - [Uso](#uso)
 - [Preguntas frecuentes](#-preguntas-frecuentes)
@@ -136,28 +134,6 @@ Proyecto-GD-YoutubeStats/
 - **Header fijo**: Navegación siempre visible
 - **Botón scroll-to-top**: Aparece al hacer scroll hacia abajo
 
-## Variables CSS
-
-El proyecto utiliza variables CSS para facilitar el cambio de temas:
-
-```css
-:root, html[data-theme="light"] {
-  --bg-color: #ffffff;
-  --text-color: #1a1a1a;
-  --card-bg: #f5f5f5;
-  --button-bg: #e0e0e0;
-  --accent-color: #ff0000;
-}
-
-html[data-theme="dark"] {
-  --bg-color: #121212;
-  --text-color: #ffffff;
-  --card-bg: #1e1e1e;
-  --button-bg: #2a2a2a;
-  --accent-color: #ff4444;
-}
-```
-
 ## Datos de los Canales
 
 Cada canal contiene la siguiente información:
@@ -166,26 +142,6 @@ Cada canal contiene la siguiente información:
 - `suscriptores`: Número de suscriptores
 - `origen`: País de origen
 - `link`: Enlace directo al canal
-
-## Personalización
-
-### Cambiar tamaño de avatares
-En `styles.css`, modificar:
-```css
-.channel-avatar {
-  width: 72px;  /* Cambiar este valor */
-  height: 72px; /* Cambiar este valor */
-}
-```
-
-### Cambiar elementos por página
-En `app.js`, modificar:
-```javascript
-const ITEMS_PER_PAGE = 100; // Cambiar este valor
-```
-
-### Modificar colores del tema
-En `styles.css`, ajustar las variables CSS en `:root` y `html[data-theme="dark"]`
 
 ## Notas Importantes
 
