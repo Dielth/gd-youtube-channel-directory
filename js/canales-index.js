@@ -1,4 +1,4 @@
-// Generated  : 2026-12-20 14:24
+// Generated  : 2026-12-28 14:50
 const CANALES_INDEX = [
   {
     "nombreCanal": "RobTopGames",
@@ -38,7 +38,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Stivenelvro",
     "canalBuscado": "Stivenelvro geometry dash",
-    "suscriptores": "3740000",
+    "suscriptores": "3750000",
     "origen": "Colombia",
     "link": "https://www.youtube.com/channel/UCCS9Cwcx0kloTq3eXV5VF0w"
   },
@@ -52,21 +52,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Nexus [GD]",
     "canalBuscado": "Nexus geometry dash",
-    "suscriptores": "3480000",
+    "suscriptores": "3490000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCZwP1iUQiAKYQp5w-9mJb_w"
   },
   {
     "nombreCanal": "Glowst",
     "canalBuscado": "Glowst geometry dash",
-    "suscriptores": "2730000",
+    "suscriptores": "2760000",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCMijBBDbAWOv-Hysz6QAdXw"
   },
   {
     "nombreCanal": "MrDasher69",
     "canalBuscado": "MrDasher69 geometry dash",
-    "suscriptores": "2560000",
+    "suscriptores": "2590000",
     "origen": "Nueva Zelanda",
     "link": "https://www.youtube.com/channel/UC73ZU2bcQ-aFlioUsOEmTgA"
   },
@@ -80,7 +80,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Chief Brioso",
     "canalBuscado": "Chief Brioso geometry dash",
-    "suscriptores": "2190000",
+    "suscriptores": "2200000",
     "origen": "España",
     "link": "https://www.youtube.com/channel/UC2Tr3C7Bofl_wv6yMSOkzoA"
   },
@@ -108,14 +108,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "BiteSterxBeast",
     "canalBuscado": "BiteSterxBeast geometry dash",
-    "suscriptores": "1760000",
+    "suscriptores": "1770000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UC3kTNhPTzAgL1okqfsyEMhg"
   },
   {
     "nombreCanal": "KingSammelot",
     "canalBuscado": "KingSammelot geometry dash",
-    "suscriptores": "1740000",
+    "suscriptores": "1750000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCIPKDdl4776Bmw7lJYvZzLg"
   },
@@ -157,7 +157,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Zoink",
     "canalBuscado": "Zoink geometry dash",
-    "suscriptores": "1460000",
+    "suscriptores": "1470000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCWB5bXE2mtdtT42csZv-w6A"
   },
@@ -171,7 +171,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Doggie",
     "canalBuscado": "Doggie geometry dash",
-    "suscriptores": "1270000",
+    "suscriptores": "1280000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UC3ZhM0fDxU9bqqlwWRMHwuw"
   },
@@ -213,14 +213,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "GD Colon",
     "canalBuscado": "GD Colon geometry dash",
-    "suscriptores": "957000",
+    "suscriptores": "958000",
     "origen": "Canada",
     "link": "https://www.youtube.com/channel/UCFDsxSlQXpLLpVScy2NmbcQ"
   },
   {
     "nombreCanal": "Titan Channel",
     "canalBuscado": "Titan Channel geometry dash",
-    "suscriptores": "943000",
+    "suscriptores": "944000",
     "origen": "Ucrania",
     "link": "https://www.youtube.com/channel/UCLYn9KC1FujKVb52T73Py-Q"
   },
@@ -239,18 +239,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCGWyTBQwywMLCjonxM_jqZQ"
   },
   {
-    "nombreCanal": "Im Fernando UwU",
-    "canalBuscado": "Im Fernando UwU geometry dash",
-    "suscriptores": "811000",
-    "origen": "Mexico",
-    "link": "https://www.youtube.com/channel/UCyZuASjcqeUrr6oZRtnNanQ"
-  },
-  {
     "nombreCanal": "Deluxe12",
     "canalBuscado": "Deluxe12 geometry dash",
-    "suscriptores": "811000",
+    "suscriptores": "814000",
     "origen": "Perú",
     "link": "https://www.youtube.com/channel/UCfnGctNfc_tiUnnOkXZ1J1w"
+  },
+  {
+    "nombreCanal": "Im Fernando UwU",
+    "canalBuscado": "Im Fernando UwU geometry dash",
+    "suscriptores": "813000",
+    "origen": "Mexico",
+    "link": "https://www.youtube.com/channel/UCyZuASjcqeUrr6oZRtnNanQ"
   },
   {
     "nombreCanal": "Press Start",
@@ -269,42 +269,42 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "KingSammeLIVE",
     "canalBuscado": "KingSammeLIVE geometry dash",
-    "suscriptores": "761000",
+    "suscriptores": "767000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UC4hHembiwfLQZP2u98XPG2Q"
   },
   {
     "nombreCanal": "DeCody",
     "canalBuscado": "DeCody geometry dash",
-    "suscriptores": "742000",
+    "suscriptores": "743000",
     "origen": "Rusia",
     "link": "https://www.youtube.com/channel/UCM_BLlJOpG33ClrlRH34OZQ"
   },
   {
     "nombreCanal": "Neiro",
     "canalBuscado": "Neiro geometry dash",
-    "suscriptores": "704000",
+    "suscriptores": "706000",
     "origen": "Ucrania",
     "link": "https://www.youtube.com/channel/UCCj0f5y47A94_dahjTbem-A"
   },
   {
     "nombreCanal": "XcreatorGoal",
     "canalBuscado": "XcreatorGoal geometry dash",
-    "suscriptores": "665000",
+    "suscriptores": "666000",
     "origen": "Suecia",
     "link": "https://www.youtube.com/channel/UC33L-Y8asG7gju6f-4-Cl2g"
   },
   {
     "nombreCanal": "MaFFaKa",
     "canalBuscado": "MaFFaKa geometry dash",
-    "suscriptores": "619000",
+    "suscriptores": "620000",
     "origen": "Rusia",
     "link": "https://www.youtube.com/channel/UC4jji6MYkWXsL6t9iCv4JcQ"
   },
   {
     "nombreCanal": "Clementdav GD",
     "canalBuscado": "Clementdav GD",
-    "suscriptores": "617000",
+    "suscriptores": "619000",
     "origen": "Indonesia",
     "link": "https://www.youtube.com/channel/UCKCXkVfDlchSk-VGBI5GZcA"
   },
@@ -318,21 +318,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Moldy",
     "canalBuscado": "Moldy geometry dash",
-    "suscriptores": "567000",
+    "suscriptores": "568000",
     "origen": "Canada",
     "link": "https://www.youtube.com/channel/UCseHDTIJ6ecGo2WcNAFLFCg"
   },
   {
     "nombreCanal": "Sdslayer",
     "canalBuscado": "Sdslayer geometry dash",
-    "suscriptores": "518000",
+    "suscriptores": "519000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCfHX3ok3eN4oHGWvR1PCOlA"
   },
   {
     "nombreCanal": "SrGuillester",
     "canalBuscado": "SrGuillester geometry dash",
-    "suscriptores": "518000",
+    "suscriptores": "519000",
     "origen": "España",
     "link": "https://www.youtube.com/channel/UCyJzursaN4XBqT9u6h9vvVQ"
   },
@@ -344,18 +344,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCAdTFG2V9RHAMTLJqzn85Hw"
   },
   {
+    "nombreCanal": "SquishyMan",
+    "canalBuscado": "SquishyMan geometry dash",
+    "suscriptores": "508000",
+    "origen": "Canada",
+    "link": "https://www.youtube.com/channel/UCBcdScvT8BQIDw9VJ9rG4CA"
+  },
+  {
     "nombreCanal": "RockyJones [GD]",
     "canalBuscado": "RockyJones [GD] geometry dash",
     "suscriptores": "506000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCyUc_GsZE4GWkS6_tU5e1UQ"
-  },
-  {
-    "nombreCanal": "SquishyMan",
-    "canalBuscado": "SquishyMan geometry dash",
-    "suscriptores": "505000",
-    "origen": "Canada",
-    "link": "https://www.youtube.com/channel/UCBcdScvT8BQIDw9VJ9rG4CA"
   },
   {
     "nombreCanal": "Juniper",
@@ -367,7 +367,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Spu7Nix",
     "canalBuscado": "Spu7nix geometry dash",
-    "suscriptores": "480000",
+    "suscriptores": "481000",
     "origen": "Noruega",
     "link": "https://www.youtube.com/channel/UCY79evmrPSaFIxnjnY7exNQ"
   },
@@ -381,21 +381,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "VortroxTwo",
     "canalBuscado": "VortroxTwo geometry dash",
-    "suscriptores": "473000",
+    "suscriptores": "477000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCB0ik-vsI_JhHYzN-L8hfpA"
   },
   {
     "nombreCanal": "Sarix",
     "canalBuscado": "sarix geometry dash",
-    "suscriptores": "471000",
+    "suscriptores": "476000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCxy6pfD6wXpof8nTdaMdS7w"
   },
   {
     "nombreCanal": "Geo GD",
     "canalBuscado": "Geo GD",
-    "suscriptores": "464000",
+    "suscriptores": "466000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCZ5Crenfm9hAt5PgXjZMx9w"
   },
@@ -430,7 +430,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "MrTopi",
     "canalBuscado": "MrTopi geometry dash",
-    "suscriptores": "422000",
+    "suscriptores": "424000",
     "origen": "Corea del Sur",
     "link": "https://www.youtube.com/channel/UCofE7Ujnz00NLiyqhkq9sEQ"
   },
@@ -444,14 +444,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Leneuinst",
     "canalBuscado": "Leneuinst geometry dash",
-    "suscriptores": "420000",
+    "suscriptores": "419000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCrOT0_gAQMrZWzO2vfoeJfw"
   },
   {
     "nombreCanal": "TCD",
     "canalBuscado": "TCD (TCD_Media, tcd gd) geometry dash",
-    "suscriptores": "415000",
+    "suscriptores": "419000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCryGXpN-Jo0JfI1j7WKhNMQ"
   },
@@ -465,14 +465,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "npesta",
     "canalBuscado": "npesta geometry dash",
-    "suscriptores": "399000",
+    "suscriptores": "400000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UC9cqZITak5v02ciYEP1Lj-w"
   },
   {
     "nombreCanal": "WorldGame",
     "canalBuscado": "WorldGame geometry dash",
-    "suscriptores": "398000",
+    "suscriptores": "399000",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCQWPkJZLfx2euYHGOdSDflg"
   },
@@ -493,9 +493,16 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Icee Mickey (ICM)",
     "canalBuscado": "Icee Mickey (ICM)",
-    "suscriptores": "387000",
+    "suscriptores": "388000",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCPmIF7XasLZ2CKZxW-YGwXQ"
+  },
+  {
+    "nombreCanal": "Alias",
+    "canalBuscado": "Alias geometry dash",
+    "suscriptores": "384000",
+    "origen": "Eslovenia",
+    "link": "https://www.youtube.com/channel/UCxBwRiALna3v8qUE7pqyMEw"
   },
   {
     "nombreCanal": "SiKky",
@@ -505,16 +512,9 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCe3xPxNZ5rGh3RvYUwvNIhQ"
   },
   {
-    "nombreCanal": "Alias",
-    "canalBuscado": "Alias geometry dash",
-    "suscriptores": "381000",
-    "origen": "Eslovenia",
-    "link": "https://www.youtube.com/channel/UCxBwRiALna3v8qUE7pqyMEw"
-  },
-  {
     "nombreCanal": "Peter Brayham",
     "canalBuscado": "Peter Brayham geometry dash",
-    "suscriptores": "375000",
+    "suscriptores": "378000",
     "origen": "Perú",
     "link": "https://www.youtube.com/channel/UCRir5qGOe3X4-d155LMj8zQ"
   },
@@ -533,37 +533,37 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCkyi5MwbCz1TnV-Mq3c0yNg"
   },
   {
-    "nombreCanal": "baby bella ᥫ᭡",
-    "canalBuscado": "baby bella geometry dash",
-    "suscriptores": "370000",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCAp_BkzP7xyd35WywkdM85A"
-  },
-  {
     "nombreCanal": "DIMA GD 2",
     "canalBuscado": "DIMA GD geometry dash",
-    "suscriptores": "370000",
+    "suscriptores": "372000",
     "origen": "Ucrania",
     "link": "https://www.youtube.com/channel/UCOtFuv0DpPzCVavtjSDt5Tw"
   },
   {
+    "nombreCanal": "baby bella ᥫ᭡",
+    "canalBuscado": "baby bella geometry dash",
+    "suscriptores": "369000",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCAp_BkzP7xyd35WywkdM85A"
+  },
+  {
     "nombreCanal": "Waboo",
     "canalBuscado": "Waboo geometry dash",
-    "suscriptores": "355000",
+    "suscriptores": "359000",
     "origen": "Paises Bajos",
     "link": "https://www.youtube.com/channel/UChXQkbAc9QpB-BirrYBAvmw"
   },
   {
     "nombreCanal": "Trick",
     "canalBuscado": "Trick geometry dash",
-    "suscriptores": "354000",
+    "suscriptores": "355000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCDrQwFlK3stlIFcpURfexnA"
   },
   {
     "nombreCanal": "wPopoff",
     "canalBuscado": "wPopoff geometry dash",
-    "suscriptores": "345000",
+    "suscriptores": "347000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UC4KyIYZD1CfGCsfgB6b9gAw"
   },
@@ -591,21 +591,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Michigun",
     "canalBuscado": "Michigun geometry dash",
-    "suscriptores": "323000",
+    "suscriptores": "324000",
     "origen": "Austria",
     "link": "https://www.youtube.com/channel/UCaELb0SMbP3WChAsEm_glBg"
   },
   {
     "nombreCanal": "icedcave",
     "canalBuscado": "icedcave geometry dash",
-    "suscriptores": "311000",
+    "suscriptores": "312000",
     "origen": "Canada",
     "link": "https://www.youtube.com/channel/UCnG4WVthOU8yEqjol4BR44g"
   },
   {
     "nombreCanal": "RomixTatar",
     "canalBuscado": "RomixTatar",
-    "suscriptores": "311000",
+    "suscriptores": "312000",
     "origen": "Rusia",
     "link": "https://www.youtube.com/channel/UCWFv8GY8SjeSLaKwbJrO1oQ"
   },
@@ -638,6 +638,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCd3A_2QeIkBVOUDboJ2KcEg"
   },
   {
+    "nombreCanal": "Tride",
+    "canalBuscado": "Tride geometry dash",
+    "suscriptores": "286000",
+    "origen": "Australia",
+    "link": "https://www.youtube.com/channel/UChMfJ8DarrVRUeyg-pioHuQ"
+  },
+  {
     "nombreCanal": "Stacks",
     "canalBuscado": "StacksOriginals geometry dash",
     "suscriptores": "285000",
@@ -645,25 +652,25 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCWH5icNH6uFag6L7jVlqdRQ"
   },
   {
-    "nombreCanal": "Tride",
-    "canalBuscado": "Tride geometry dash",
-    "suscriptores": "285000",
-    "origen": "Australia",
-    "link": "https://www.youtube.com/channel/UChMfJ8DarrVRUeyg-pioHuQ"
-  },
-  {
     "nombreCanal": "RETROMAN",
     "canalBuscado": "RETROMAN (RetroManGD)",
-    "suscriptores": "283000",
+    "suscriptores": "284000",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCKxhwkteGIk0jK13Hqu2nVw"
   },
   {
     "nombreCanal": "Secret Way",
     "canalBuscado": "Secret Way geometry dash",
-    "suscriptores": "275000",
+    "suscriptores": "276000",
     "origen": "Reino Unido",
     "link": "https://www.youtube.com/channel/UCeqsakeh_3vW4I8mM82VRVg"
+  },
+  {
+    "nombreCanal": "Conix",
+    "canalBuscado": "Conix geometry dash",
+    "suscriptores": "272000",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCiAfSJVsytxVzMtwq22V29A"
   },
   {
     "nombreCanal": "Jhostyn Sanchez",
@@ -673,16 +680,9 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCBxcQu1U7UUYOgxFhkHGZGQ"
   },
   {
-    "nombreCanal": "Conix",
-    "canalBuscado": "Conix geometry dash",
-    "suscriptores": "269000",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCiAfSJVsytxVzMtwq22V29A"
-  },
-  {
     "nombreCanal": "Vinny",
     "canalBuscado": "Vinny (vinnycha123)",
-    "suscriptores": "264000",
+    "suscriptores": "265000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCDYJ68EY0lOq5-LI4bQzz6g"
   },
@@ -722,18 +722,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCeHCkgQgPgnyM_KAQ_U8z0w"
   },
   {
+    "nombreCanal": "Hapy Pace",
+    "canalBuscado": "Hapy Pace geometry dash",
+    "suscriptores": "247000",
+    "origen": "Filipinas",
+    "link": "https://www.youtube.com/channel/UCGmW1LctT9eOpIQqZ50vi-g"
+  },
+  {
     "nombreCanal": "Ivan [GD] ツ",
     "canalBuscado": "Ivan [GD]",
     "suscriptores": "246000",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCLeGCdcmid2TwJAuV0YLENA"
-  },
-  {
-    "nombreCanal": "Hapy Pace",
-    "canalBuscado": "Hapy Pace geometry dash",
-    "suscriptores": "245000",
-    "origen": "Filipinas",
-    "link": "https://www.youtube.com/channel/UCGmW1LctT9eOpIQqZ50vi-g"
   },
   {
     "nombreCanal": "Let's play Geometry Dash!",
@@ -780,21 +780,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Daily Dose of Geometry Dash",
     "canalBuscado": "Daily Dose of Geometry Dash geometry dash",
-    "suscriptores": "224000",
+    "suscriptores": "225000",
     "origen": "Brasil",
     "link": "https://www.youtube.com/channel/UCfKwCTDwYnnwU2kgTOycsCA"
   },
   {
     "nombreCanal": "MUSIC SOUNDS [GD]",
     "canalBuscado": "MUSIC SOUNDS [GD] geometry dash",
-    "suscriptores": "221000",
+    "suscriptores": "222000",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCdZZJ997nx0GcB_doVU8yzw"
   },
   {
     "nombreCanal": "MatMart",
     "canalBuscado": "MatMart geometry dash",
-    "suscriptores": "221000",
+    "suscriptores": "222000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UC6q-2pb_iCy-bycBBNZ22AQ"
   },
@@ -808,7 +808,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Cursed",
     "canalBuscado": "Cursed geometry dash",
-    "suscriptores": "219000",
+    "suscriptores": "220000",
     "origen": "Reino Unido",
     "link": "https://www.youtube.com/channel/UCp8PEMPZh8gqvF0Zl0GeIrw"
   },
@@ -829,7 +829,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "gdsandstorm",
     "canalBuscado": "gdsandstorm geometry dash",
-    "suscriptores": "208000",
+    "suscriptores": "209000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCg4wDHtYJK-6GtRW305sZOw"
   },
@@ -857,14 +857,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "razing717",
     "canalBuscado": "razing717 geometry dash",
-    "suscriptores": "198000",
+    "suscriptores": "199000",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCElvdTxqXQouuIPqTjadtJA"
   },
   {
     "nombreCanal": "Mr.Alternal",
     "canalBuscado": "Mr. Alternal (mralt) geometry dash",
-    "suscriptores": "197000",
+    "suscriptores": "198000",
     "origen": "República Dominicana",
     "link": "https://www.youtube.com/channel/UC0Z-BUjFrrQAy9VD5BBdhtA"
   },
@@ -899,7 +899,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Ant_Gam3R",
     "canalBuscado": "Ant_Gam3R gd",
-    "suscriptores": "189000",
+    "suscriptores": "190000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCK5nurvJDPSAcu6v8QBUvXQ"
   },
@@ -927,9 +927,16 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Blueskii",
     "canalBuscado": "Blueskii geometry dash",
-    "suscriptores": "178000",
+    "suscriptores": "179000",
     "origen": "Canada",
     "link": "https://www.youtube.com/channel/UClbkcF9zCpOgmk9F4WmMajg"
+  },
+  {
+    "nombreCanal": "Wordee",
+    "canalBuscado": "Wordee geometry dash",
+    "suscriptores": "179000",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCk20sKBMbbHbuZsnj1UTt-Q"
   },
   {
     "nombreCanal": "Just a GD player",
@@ -937,13 +944,6 @@ const CANALES_INDEX = [
     "suscriptores": "177000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCVqV78rREnC02D1-5qYyxZQ"
-  },
-  {
-    "nombreCanal": "Wordee",
-    "canalBuscado": "Wordee geometry dash",
-    "suscriptores": "177000",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCk20sKBMbbHbuZsnj1UTt-Q"
   },
   {
     "nombreCanal": "NK7338",
@@ -969,7 +969,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Diamond",
     "canalBuscado": "Diamond (diamond gd)",
-    "suscriptores": "172000",
+    "suscriptores": "173000",
     "origen": "",
     "link": "https://www.youtube.com/channel/UC1Vqw9ZWph_NyNbRl7T1OUA"
   },
@@ -983,16 +983,9 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Vit12",
     "canalBuscado": "Vit12 geometry dash",
-    "suscriptores": "162000",
+    "suscriptores": "163000",
     "origen": "Brasil",
     "link": "https://www.youtube.com/channel/UC3j8suMqS10DFcJH4Oei_8g"
-  },
-  {
-    "nombreCanal": "TheHypno",
-    "canalBuscado": "TheHypno geometry dash",
-    "suscriptores": "161000",
-    "origen": "Honduras",
-    "link": "https://www.youtube.com/channel/UCTlv2Ame-XFKkhsHZ9lhNpw"
   },
   {
     "nombreCanal": "Technical",
@@ -1002,9 +995,16 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCP5wwq4_TAqJZHaU7_oLj4w"
   },
   {
+    "nombreCanal": "TheHypno",
+    "canalBuscado": "TheHypno geometry dash",
+    "suscriptores": "160000",
+    "origen": "Honduras",
+    "link": "https://www.youtube.com/channel/UCTlv2Ame-XFKkhsHZ9lhNpw"
+  },
+  {
     "nombreCanal": "YcreatorGoal",
     "canalBuscado": "Ycreatorgoal geometry dash",
-    "suscriptores": "158000",
+    "suscriptores": "159000",
     "origen": "Suecia",
     "link": "https://www.youtube.com/channel/UC0cESIuMDe-A4G8Ya7Br_Ew"
   },
@@ -1018,7 +1018,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "pimto",
     "canalBuscado": "pimto geometry dash",
-    "suscriptores": "156000",
+    "suscriptores": "157000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCoho-TZcAx7qSKR5_0X4IaA"
   },
@@ -1030,6 +1030,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCwmhT7iaVDc5q90Pkt8xp2w"
   },
   {
+    "nombreCanal": "NoNap",
+    "canalBuscado": "NoNap geometry dash",
+    "suscriptores": "154000",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCEMiCvu9cnqg3Z5yjwmmNMA"
+  },
+  {
     "nombreCanal": "Vernam",
     "canalBuscado": "Vernam geometry dash",
     "suscriptores": "153000",
@@ -1037,11 +1044,11 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCqjw1soP57pZe0BW3ITBBLA"
   },
   {
-    "nombreCanal": "NoNap",
-    "canalBuscado": "NoNap geometry dash",
+    "nombreCanal": "Denni",
+    "canalBuscado": "Denni (fakedenni gd)",
     "suscriptores": "153000",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCEMiCvu9cnqg3Z5yjwmmNMA"
+    "origen": "Canada",
+    "link": "https://www.youtube.com/channel/UCLSGb-2eIv4CnSUKT5QseNw"
   },
   {
     "nombreCanal": "Adya",
@@ -1049,13 +1056,6 @@ const CANALES_INDEX = [
     "suscriptores": "152000",
     "origen": "Marruecos",
     "link": "https://www.youtube.com/channel/UC-gI8HSafXZPbLUsRtwTmKg"
-  },
-  {
-    "nombreCanal": "Denni",
-    "canalBuscado": "Denni (fakedenni gd)",
-    "suscriptores": "152000",
-    "origen": "Canada",
-    "link": "https://www.youtube.com/channel/UCLSGb-2eIv4CnSUKT5QseNw"
   },
   {
     "nombreCanal": "LandSlide",
@@ -1102,7 +1102,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "NIMPOP",
     "canalBuscado": "NIMPOP geometry dash",
-    "suscriptores": "135000",
+    "suscriptores": "136000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCLnXAU0To38t7sS2bUBnvZA"
   },
@@ -1121,6 +1121,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCj0BuCNiqG1wJrnSFEvtmTw"
   },
   {
+    "nombreCanal": "Gerson Gaming",
+    "canalBuscado": "Gerson Gaming geometry dash",
+    "suscriptores": "130000",
+    "origen": "Perú",
+    "link": "https://www.youtube.com/channel/UC5RbqpedtbrMMBi7HjhFQoQ"
+  },
+  {
     "nombreCanal": "VIX50",
     "canalBuscado": "VIX50 geometry dash",
     "suscriptores": "128000",
@@ -1128,11 +1135,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCfgqZ31lrn3oVqErhlHCv_g"
   },
   {
-    "nombreCanal": "Gerson Gaming",
-    "canalBuscado": "Gerson Gaming geometry dash",
-    "suscriptores": "128000",
-    "origen": "Perú",
-    "link": "https://www.youtube.com/channel/UC5RbqpedtbrMMBi7HjhFQoQ"
+    "nombreCanal": "Algo",
+    "canalBuscado": "Algo geometry dash",
+    "suscriptores": "125000",
+    "origen": "Canada",
+    "link": "https://www.youtube.com/channel/UCCz-Q-X8YqXPnsQKrsOg6WQ"
+  },
+  {
+    "nombreCanal": "Colours Gaming",
+    "canalBuscado": "Colours Gaming geometry dash",
+    "suscriptores": "125000",
+    "origen": "Australia",
+    "link": "https://www.youtube.com/channel/UCHt4R__rdbHUHu1hFWPKZ2A"
   },
   {
     "nombreCanal": "cool pizza man stuff",
@@ -1142,32 +1156,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCZgsI-Ym6v0bGuucQ9G5iYA"
   },
   {
-    "nombreCanal": "Algo",
-    "canalBuscado": "Algo geometry dash",
+    "nombreCanal": "Bli",
+    "canalBuscado": "Bli geometry dash",
     "suscriptores": "124000",
-    "origen": "Canada",
-    "link": "https://www.youtube.com/channel/UCCz-Q-X8YqXPnsQKrsOg6WQ"
-  },
-  {
-    "nombreCanal": "Colours Gaming",
-    "canalBuscado": "Colours Gaming geometry dash",
-    "suscriptores": "124000",
-    "origen": "Australia",
-    "link": "https://www.youtube.com/channel/UCHt4R__rdbHUHu1hFWPKZ2A"
+    "origen": "Paises Bajos",
+    "link": "https://www.youtube.com/channel/UC3HAsAJaHumVypeYI3F-0VQ"
   },
   {
     "nombreCanal": "Samifying",
     "canalBuscado": "Samifying geometry dash",
-    "suscriptores": "123000",
+    "suscriptores": "122000",
     "origen": "Austria",
     "link": "https://www.youtube.com/channel/UCbNYvEBuKmVW2ysGLvlrLnw"
-  },
-  {
-    "nombreCanal": "Bli",
-    "canalBuscado": "Bli geometry dash",
-    "suscriptores": "122000",
-    "origen": "Paises Bajos",
-    "link": "https://www.youtube.com/channel/UC3HAsAJaHumVypeYI3F-0VQ"
   },
   {
     "nombreCanal": "LufeGamer!",
@@ -1228,7 +1228,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "schark",
     "canalBuscado": "schark geometry dash",
-    "suscriptores": "108000",
+    "suscriptores": "109000",
     "origen": "Canada",
     "link": "https://www.youtube.com/channel/UCneZk0Ry7JINfUcRTPxy2hQ"
   },
@@ -1242,7 +1242,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "KelanKraft",
     "canalBuscado": "KelanKraft geometry dash",
-    "suscriptores": "103000",
+    "suscriptores": "104000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCjTCPmaMT190kJDoAiI8nuw"
   },
@@ -1261,6 +1261,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UC_zvb5Yfaou5mMghNg5t4ig"
   },
   {
+    "nombreCanal": "xBixs55",
+    "canalBuscado": "xBixs55 geometry dash",
+    "suscriptores": "101000",
+    "origen": "Perú",
+    "link": "https://www.youtube.com/channel/UCJ_ZxBjrxRsPqnmeHFCs2Zg"
+  },
+  {
     "nombreCanal": "Etzer",
     "canalBuscado": "Etzer geometry dash",
     "suscriptores": "100000",
@@ -1273,13 +1280,6 @@ const CANALES_INDEX = [
     "suscriptores": "100000",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCbeTwx_ePxEMfAUP57ROODg"
-  },
-  {
-    "nombreCanal": "xBixs55",
-    "canalBuscado": "xBixs55 geometry dash",
-    "suscriptores": "99500",
-    "origen": "Perú",
-    "link": "https://www.youtube.com/channel/UCJ_ZxBjrxRsPqnmeHFCs2Zg"
   },
   {
     "nombreCanal": "Adaf",
@@ -1298,7 +1298,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Smiffy777",
     "canalBuscado": "Smiffy777 geometry dash",
-    "suscriptores": "96900",
+    "suscriptores": "97000",
     "origen": "Reino Unido",
     "link": "https://www.youtube.com/channel/UCjdnLOWlchiNjFV7F25DlqQ"
   },
@@ -1317,6 +1317,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCoFx-9ex1Lvju6PdpAbe_8g"
   },
   {
+    "nombreCanal": "OneAlphaHelix",
+    "canalBuscado": "OneAlphaHelix geometry dash",
+    "suscriptores": "94200",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCUWDcgKLqoGxtWcBZ1oA1ZQ"
+  },
+  {
     "nombreCanal": "Androxma",
     "canalBuscado": "Androxma (androxma gd) geometry dash",
     "suscriptores": "94100",
@@ -1324,30 +1331,23 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCzg3wp_KXraQNqtpEtlPgEQ"
   },
   {
-    "nombreCanal": "OneAlphaHelix",
-    "canalBuscado": "OneAlphaHelix geometry dash",
-    "suscriptores": "93900",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCUWDcgKLqoGxtWcBZ1oA1ZQ"
-  },
-  {
     "nombreCanal": "snack",
     "canalBuscado": "snack(snxckless)",
-    "suscriptores": "92800",
+    "suscriptores": "93500",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCDG7H2si-8u2NFCwMRcZv8Q"
   },
   {
     "nombreCanal": "Yuuga [GD]",
     "canalBuscado": "Yuuga [GD]",
-    "suscriptores": "90600",
+    "suscriptores": "91000",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCOC-KtScZhMdwnLP4qXiZkA"
   },
   {
     "nombreCanal": "UFokinWotM8 [GD]",
     "canalBuscado": "UFokinWotM8 [GD] geometry dash",
-    "suscriptores": "89400",
+    "suscriptores": "89600",
     "origen": "Chile",
     "link": "https://www.youtube.com/channel/UCzP96SNDDRYZgAynR6FIIyQ"
   },
@@ -1359,6 +1359,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCqcFqM7b_K3201lUfytAYog"
   },
   {
+    "nombreCanal": "Blue Space GD",
+    "canalBuscado": "Blue Space GD",
+    "suscriptores": "85200",
+    "origen": "Mexico",
+    "link": "https://www.youtube.com/channel/UCRzQC_8FF_lhDY4wA9wtw0w"
+  },
+  {
     "nombreCanal": "RaeveZ",
     "canalBuscado": "RaeveZ geometry dash",
     "suscriptores": "85100",
@@ -1368,28 +1375,28 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Danzmen",
     "canalBuscado": "DanZmen geometry dash",
-    "suscriptores": "84500",
+    "suscriptores": "84400",
     "origen": "Australia",
     "link": "https://www.youtube.com/channel/UCQRc47HQ2UETwv5H-97C6gw"
   },
   {
-    "nombreCanal": "Blue Space GD",
-    "canalBuscado": "Blue Space GD",
-    "suscriptores": "82600",
-    "origen": "Mexico",
-    "link": "https://www.youtube.com/channel/UCRzQC_8FF_lhDY4wA9wtw0w"
+    "nombreCanal": "Tio Zillent",
+    "canalBuscado": "Tio Zillent geometry dash",
+    "suscriptores": "82900",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCbCSmj8q1wtQlY9gUjFdeRA"
   },
   {
     "nombreCanal": "ZenkoGD",
     "canalBuscado": "ZenkoGD",
-    "suscriptores": "81500",
+    "suscriptores": "82200",
     "origen": "Argentina",
     "link": "https://www.youtube.com/channel/UC4OYjC_xk922KWqdCIAhZrw"
   },
   {
     "nombreCanal": "Vortrox LIVE",
     "canalBuscado": "Vortrox LIVE geometry dash",
-    "suscriptores": "80200",
+    "suscriptores": "81100",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCfewznQUggNW3KHUBiostng"
   },
@@ -1401,18 +1408,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCVrc3URrXl9LOUNsCMqVndA"
   },
   {
-    "nombreCanal": "Tio Zillent",
-    "canalBuscado": "Tio Zillent geometry dash",
-    "suscriptores": "78900",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCbCSmj8q1wtQlY9gUjFdeRA"
-  },
-  {
     "nombreCanal": "Flaaroni",
     "canalBuscado": "Flaaroni geometry dash",
     "suscriptores": "78200",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCkXJ9Egumwqpo116S_S2vtQ"
+  },
+  {
+    "nombreCanal": "Vernosis",
+    "canalBuscado": "Vernosis geometry dash",
+    "suscriptores": "77000",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCLYw5kDSog8CScAoOgmdGJQ"
   },
   {
     "nombreCanal": "HakariGD",
@@ -1429,13 +1436,6 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCyba_YAJPYeK7JoPErdlqpQ"
   },
   {
-    "nombreCanal": "Vernosis",
-    "canalBuscado": "Vernosis geometry dash",
-    "suscriptores": "76200",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCLYw5kDSog8CScAoOgmdGJQ"
-  },
-  {
     "nombreCanal": "LeroZ [GD]",
     "canalBuscado": "LeroZ [GD] geometry dash",
     "suscriptores": "75600",
@@ -1445,14 +1445,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Xanii",
     "canalBuscado": "Xanii geometry dash",
-    "suscriptores": "74300",
+    "suscriptores": "74400",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCWKmWwvDqHKD5xEcmyWyRyw"
   },
   {
     "nombreCanal": "gmdblue",
     "canalBuscado": "GMDBlue geometry dash",
-    "suscriptores": "73900",
+    "suscriptores": "74000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCr1iHADcIHxx4Y7v3FcWTqQ"
   },
@@ -1473,7 +1473,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "TheGroz [GD]",
     "canalBuscado": "TheGroz [GD] geometry dash",
-    "suscriptores": "73000",
+    "suscriptores": "73100",
     "origen": "Perú",
     "link": "https://www.youtube.com/channel/UCCp9sZyQMGURfEgoa_UtX5Q"
   },
@@ -1494,7 +1494,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Adrian Juegando",
     "canalBuscado": "Adrian Juegando geometry dash",
-    "suscriptores": "68200",
+    "suscriptores": "68400",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UC3CUICNaqbuFCsSSmQaIw_w"
   },
@@ -1515,7 +1515,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Rykiion",
     "canalBuscado": "Rykiion geometry dash",
-    "suscriptores": "65900",
+    "suscriptores": "66000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCCFZ1P7Nt5esRuajFcl8ARg"
   },
@@ -1534,18 +1534,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCrc6lZHTLTdggwN0jzhuxng"
   },
   {
+    "nombreCanal": "4am",
+    "canalBuscado": "4am geometry dash",
+    "suscriptores": "63300",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCDq56svg1gQhKES5aH-PsfQ"
+  },
+  {
     "nombreCanal": "AetherDark [GD]",
     "canalBuscado": "AetherDark [GD]",
     "suscriptores": "63200",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCKK7H7JYVyb_TNO8GJhkKPQ"
-  },
-  {
-    "nombreCanal": "4am",
-    "canalBuscado": "4am geometry dash",
-    "suscriptores": "63100",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCDq56svg1gQhKES5aH-PsfQ"
   },
   {
     "nombreCanal": "Stormfly",
@@ -1557,7 +1557,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "CuLuC",
     "canalBuscado": "CuLuC geometry dash",
-    "suscriptores": "62200",
+    "suscriptores": "62300",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UClM8ts48_FuAbmIb1ISjZQw"
   },
@@ -1576,6 +1576,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCpdDW0ZdzoRzioT4eTfn-yw"
   },
   {
+    "nombreCanal": "Jeyzor",
+    "canalBuscado": "Jeyzor geometry dash",
+    "suscriptores": "60900",
+    "origen": "Finlandia",
+    "link": "https://www.youtube.com/channel/UCaOPwdY2acc-55PVSxnULIQ"
+  },
+  {
     "nombreCanal": "Danolex",
     "canalBuscado": "Danolex geometry dash",
     "suscriptores": "60800",
@@ -1583,11 +1590,11 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UC5hEBLZqXINNYu1Fqpwb1VQ"
   },
   {
-    "nombreCanal": "Jeyzor",
-    "canalBuscado": "Jeyzor geometry dash",
-    "suscriptores": "60800",
-    "origen": "Finlandia",
-    "link": "https://www.youtube.com/channel/UCaOPwdY2acc-55PVSxnULIQ"
+    "nombreCanal": "OniLink",
+    "canalBuscado": "OniLink geometry dash",
+    "suscriptores": "60700",
+    "origen": "Francia",
+    "link": "https://www.youtube.com/channel/UCM-P1bpreOWiHx2BZ23HuiQ"
   },
   {
     "nombreCanal": "JudaherlavGamer",
@@ -1597,23 +1604,16 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCGd0aV5RhJmSCDZ-GB_ZZnQ"
   },
   {
-    "nombreCanal": "OniLink",
-    "canalBuscado": "OniLink geometry dash",
-    "suscriptores": "58600",
-    "origen": "Francia",
-    "link": "https://www.youtube.com/channel/UCM-P1bpreOWiHx2BZ23HuiQ"
-  },
-  {
     "nombreCanal": "Megatronic",
     "canalBuscado": "Megatronic geometry dash",
-    "suscriptores": "58400",
+    "suscriptores": "58800",
     "origen": "Perú",
     "link": "https://www.youtube.com/channel/UCJ_tfcP1PQ86_L0C7wQrGkQ"
   },
   {
     "nombreCanal": "Donei GD",
     "canalBuscado": "Donei GD",
-    "suscriptores": "58200",
+    "suscriptores": "58500",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCOfxLRLmGX_-03Y3UyIDHog"
   },
@@ -1660,18 +1660,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCi0zobtXomFBvUqzu82LTPA"
   },
   {
-    "nombreCanal": "Geometry Dash Creator School",
-    "canalBuscado": "Geometry Dash Creator School geometry dash",
-    "suscriptores": "55700",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCRdxsHmB9zs2wrRL2dZCPPg"
-  },
-  {
     "nombreCanal": "Yudistira",
     "canalBuscado": "Yudistira geometry dash",
-    "suscriptores": "55500",
+    "suscriptores": "56000",
     "origen": "Indonesia",
     "link": "https://www.youtube.com/channel/UC6fz0r_3XUik1978TaBzYBg"
+  },
+  {
+    "nombreCanal": "Geometry Dash Creator School",
+    "canalBuscado": "Geometry Dash Creator School geometry dash",
+    "suscriptores": "55900",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCRdxsHmB9zs2wrRL2dZCPPg"
   },
   {
     "nombreCanal": "Cuatrocientos",
@@ -1690,23 +1690,23 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "q261",
     "canalBuscado": "q261 (naxxmc)",
-    "suscriptores": "54600",
+    "suscriptores": "54500",
     "origen": "España",
     "link": "https://www.youtube.com/channel/UCiJMICa0VA9rniah6Z8i5hg"
   },
   {
-    "nombreCanal": "Spidex",
-    "canalBuscado": "Spidex geometry dash",
-    "suscriptores": "54100",
-    "origen": "Mexico",
-    "link": "https://www.youtube.com/channel/UCCWeeuzSVLS2mNfri3rCdmA"
-  },
-  {
     "nombreCanal": "ren",
     "canalBuscado": "ren geometry dash",
-    "suscriptores": "54000",
+    "suscriptores": "54400",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCK36SaE3fBgeBQ7BFyBo6DA"
+  },
+  {
+    "nombreCanal": "Spidex",
+    "canalBuscado": "Spidex geometry dash",
+    "suscriptores": "54200",
+    "origen": "Mexico",
+    "link": "https://www.youtube.com/channel/UCCWeeuzSVLS2mNfri3rCdmA"
   },
   {
     "nombreCanal": "XG_YT",
@@ -1718,7 +1718,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "AudieoVisual",
     "canalBuscado": "AudioVisual geometry dash",
-    "suscriptores": "53000",
+    "suscriptores": "53100",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCweUO0FXkZ4B9GklCZB_5EQ"
   },
@@ -1730,23 +1730,23 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCujDOgdx8e7r2PTOI2H6F7g"
   },
   {
-    "nombreCanal": "Arshadow",
-    "canalBuscado": "Arshadow geometry dash",
-    "suscriptores": "52100",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCJ3-lUOz_Tcmx32EdYtO8gw"
-  },
-  {
     "nombreCanal": "GamesJoshua",
     "canalBuscado": "gamesjoshua geometry dash",
-    "suscriptores": "52000",
+    "suscriptores": "52400",
     "origen": "Colombia",
     "link": "https://www.youtube.com/channel/UCTCUEnCvUMWmQBCTq8VSjqg"
   },
   {
+    "nombreCanal": "Arshadow",
+    "canalBuscado": "Arshadow geometry dash",
+    "suscriptores": "52300",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCJ3-lUOz_Tcmx32EdYtO8gw"
+  },
+  {
     "nombreCanal": "Whizkid05",
     "canalBuscado": "Whizkid05 geometry dash",
-    "suscriptores": "51100",
+    "suscriptores": "51200",
     "origen": "",
     "link": "https://www.youtube.com/channel/UC2ukkTXV0bpVsobRKg6xgnA"
   },
@@ -1760,7 +1760,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "MAXDASH",
     "canalBuscado": "MAXDASH geometry dash",
-    "suscriptores": "50300",
+    "suscriptores": "50500",
     "origen": "Francia",
     "link": "https://www.youtube.com/channel/UCjn43D5NkUgaj4HuXr492kQ"
   },
@@ -1779,18 +1779,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCt7KGLrrB8I3kcJoWKSzf2w"
   },
   {
+    "nombreCanal": "MrSpaghetti",
+    "canalBuscado": "MrSpaghetti geometry dash",
+    "suscriptores": "49500",
+    "origen": "Francia",
+    "link": "https://www.youtube.com/channel/UCwWVji4MR5FDg3jaL8RAonA"
+  },
+  {
     "nombreCanal": "Geometry Dash MegaMan",
     "canalBuscado": "Geometry Dash MegaMan",
     "suscriptores": "49300",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCv1IHPJJXbGifkKhZdSNiag"
-  },
-  {
-    "nombreCanal": "MrSpaghetti",
-    "canalBuscado": "MrSpaghetti geometry dash",
-    "suscriptores": "49300",
-    "origen": "Francia",
-    "link": "https://www.youtube.com/channel/UCwWVji4MR5FDg3jaL8RAonA"
   },
   {
     "nombreCanal": "LordVadercraft",
@@ -1802,21 +1802,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Daily Geometry Dash 2.3 News",
     "canalBuscado": "Daily Geometry Dash 2.3 News geometry dash",
-    "suscriptores": "47500",
+    "suscriptores": "47400",
     "origen": "Alemania",
     "link": "https://www.youtube.com/channel/UCs36dGrVT148ATzxpK8V-hA"
   },
   {
     "nombreCanal": "lBleyser7w7l",
     "canalBuscado": "Bleyser7w7 [GD]",
-    "suscriptores": "47200",
+    "suscriptores": "47400",
     "origen": "Perú",
     "link": "https://www.youtube.com/channel/UCaQJR3e1OaThlw2a3rhSpNA"
   },
   {
     "nombreCanal": "TCD Extra",
     "canalBuscado": "TCD Extra geometry dash",
-    "suscriptores": "47100",
+    "suscriptores": "47300",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCqzwM6DHAHTbtoFFDuiHv4g"
   },
@@ -1844,7 +1844,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "SMango23",
     "canalBuscado": "SMango23 geometry dash",
-    "suscriptores": "45200",
+    "suscriptores": "45300",
     "origen": "Reino Unido",
     "link": "https://www.youtube.com/channel/UCqhZaKcjQa4i5zi5lpuJ4CA"
   },
@@ -1856,6 +1856,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCy7Y7NrcWh_SEJSEsvDnprQ"
   },
   {
+    "nombreCanal": "RyexusYT",
+    "canalBuscado": "Ryexus",
+    "suscriptores": "44000",
+    "origen": "España",
+    "link": "https://www.youtube.com/channel/UCabHSk2xWMDzyb8U8oy30qg"
+  },
+  {
     "nombreCanal": "ProGamerYT [GD]",
     "canalBuscado": "ProGamerYT [GD]",
     "suscriptores": "43800",
@@ -1863,25 +1870,25 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCFK45wvBClQZGOZf8A9h5Sg"
   },
   {
-    "nombreCanal": "RyexusYT",
-    "canalBuscado": "Ryexus",
-    "suscriptores": "43700",
-    "origen": "España",
-    "link": "https://www.youtube.com/channel/UCabHSk2xWMDzyb8U8oy30qg"
-  },
-  {
     "nombreCanal": "n1ckxd",
     "canalBuscado": "n1ckxd geometry dash",
-    "suscriptores": "42700",
+    "suscriptores": "42800",
     "origen": "Rusia",
     "link": "https://www.youtube.com/channel/UCSHUlvxZsDy-tPbD_7G1JFg"
   },
   {
     "nombreCanal": "Acrellux",
     "canalBuscado": "Acrellux geometry dash",
-    "suscriptores": "42600",
+    "suscriptores": "42800",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCc1Y155G7SkVjRmKgpLsxoQ"
+  },
+  {
+    "nombreCanal": "krystalite",
+    "canalBuscado": "krystalite geometry dash",
+    "suscriptores": "42400",
+    "origen": "Perú",
+    "link": "https://www.youtube.com/channel/UCvKs1ry47MnaSoduoGYNQCw"
   },
   {
     "nombreCanal": "Risp",
@@ -1891,11 +1898,11 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCKyz2cWf-IcwQoCo-okbWYA"
   },
   {
-    "nombreCanal": "krystalite",
-    "canalBuscado": "krystalite geometry dash",
-    "suscriptores": "42200",
-    "origen": "Perú",
-    "link": "https://www.youtube.com/channel/UCvKs1ry47MnaSoduoGYNQCw"
+    "nombreCanal": "Taiago",
+    "canalBuscado": "Taiago geometry dash",
+    "suscriptores": "42000",
+    "origen": "Portugal",
+    "link": "https://www.youtube.com/channel/UCRL1mP1ofogT4_BT-A2SygA"
   },
   {
     "nombreCanal": "Shocksidian",
@@ -1905,16 +1912,9 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCbchTEcs6xlWjpwx0TaSXOA"
   },
   {
-    "nombreCanal": "Taiago",
-    "canalBuscado": "Taiago geometry dash",
-    "suscriptores": "41600",
-    "origen": "Portugal",
-    "link": "https://www.youtube.com/channel/UCRL1mP1ofogT4_BT-A2SygA"
-  },
-  {
     "nombreCanal": "PrismGD",
     "canalBuscado": "PrismGD",
-    "suscriptores": "41200",
+    "suscriptores": "41400",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCiQNKE_0yncDHlW4P_LFodQ"
   },
@@ -1947,18 +1947,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCYkvV7uvfYwphnSAH33ctyA"
   },
   {
+    "nombreCanal": "myshxllo",
+    "canalBuscado": "myshxllo",
+    "suscriptores": "38700",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCKUXM7D4azwywQJr0w-bNzQ"
+  },
+  {
     "nombreCanal": "Zimnyte",
     "canalBuscado": "Zimnyte geometry dash",
     "suscriptores": "38400",
     "origen": "Polonia",
     "link": "https://www.youtube.com/channel/UC4INmazj9xN7hBH5U7_DDAg"
-  },
-  {
-    "nombreCanal": "myshxllo",
-    "canalBuscado": "myshxllo",
-    "suscriptores": "38400",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCKUXM7D4azwywQJr0w-bNzQ"
   },
   {
     "nombreCanal": "Killer200 ツ [GD]",
@@ -1975,6 +1975,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCndxFpZsHkuOP15vvbqsHbQ"
   },
   {
+    "nombreCanal": "SHAPIROMAN",
+    "canalBuscado": "SHAPIROMAN geometry dash",
+    "suscriptores": "37900",
+    "origen": "Panamá",
+    "link": "https://www.youtube.com/channel/UCrN20PHOhoe1r5sEUsFdmZw"
+  },
+  {
     "nombreCanal": "Rulas GD",
     "canalBuscado": "Rulas GD",
     "suscriptores": "37700",
@@ -1982,11 +1989,11 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCpDZbNe-LdXDvVuLW6HxLhg"
   },
   {
-    "nombreCanal": "SHAPIROMAN",
-    "canalBuscado": "SHAPIROMAN geometry dash",
-    "suscriptores": "37500",
-    "origen": "Panamá",
-    "link": "https://www.youtube.com/channel/UCrN20PHOhoe1r5sEUsFdmZw"
+    "nombreCanal": "rori",
+    "canalBuscado": "rori [gd] geometry dash",
+    "suscriptores": "37400",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCrwpUkYBmBbYaED-_os4dYA"
   },
   {
     "nombreCanal": "Spectex",
@@ -2005,28 +2012,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Bigthunder556",
     "canalBuscado": "Bigthunder556 geometry dash",
-    "suscriptores": "36800",
+    "suscriptores": "36900",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCvCKenq1emhVI3mK_1Y0sIw"
   },
   {
     "nombreCanal": "CDMusic",
     "canalBuscado": "CDMusic geometry dash",
-    "suscriptores": "36400",
+    "suscriptores": "36600",
     "origen": "Reino Unido",
     "link": "https://www.youtube.com/channel/UCOItBqiAAbWEdm21Mcv3g_Q"
   },
   {
-    "nombreCanal": "rori",
-    "canalBuscado": "rori [gd] geometry dash",
-    "suscriptores": "35900",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCrwpUkYBmBbYaED-_os4dYA"
-  },
-  {
     "nombreCanal": "Quasar",
     "canalBuscado": "Quasar geometry dash",
-    "suscriptores": "35500",
+    "suscriptores": "35400",
     "origen": "",
     "link": "https://www.youtube.com/channel/UC2eBNcFD_as5cN_eOqeqYHw"
   },
@@ -2040,14 +2040,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Spagh",
     "canalBuscado": "Spagh geometry dash",
-    "suscriptores": "33300",
+    "suscriptores": "33400",
     "origen": "Francia",
     "link": "https://www.youtube.com/channel/UC10mb6AjgBHMu1nJEpRn5yA"
   },
   {
     "nombreCanal": "A6",
     "canalBuscado": "A6 (Andrey6)",
-    "suscriptores": "32400",
+    "suscriptores": "33000",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCbopZLKeGY6fczZ4-NS-jzw"
   },
@@ -2075,21 +2075,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "BGram",
     "canalBuscado": "BGram geometry dash",
-    "suscriptores": "31700",
+    "suscriptores": "31800",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UClVbOx8fKcEozjR7rXfcsUA"
   },
   {
     "nombreCanal": "Palcek",
     "canalBuscado": "Palcek geometry dash",
-    "suscriptores": "31300",
+    "suscriptores": "31200",
     "origen": "Eslovenia",
     "link": "https://www.youtube.com/channel/UCM7CjyzaFw8YR8Kn6O2MUow"
   },
   {
     "nombreCanal": "Stardex",
     "canalBuscado": "Stardex geometry dash",
-    "suscriptores": "31100",
+    "suscriptores": "31200",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UC2Mbnm9CaB3PnRQIL4vqEeg"
   },
@@ -2110,14 +2110,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "PureL - 5th Root",
     "canalBuscado": "purel geometry dash",
-    "suscriptores": "30400",
+    "suscriptores": "30500",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCWv7qYg9v6FWBdarDs6xwMQ"
   },
   {
     "nombreCanal": "Cosmo",
     "canalBuscado": "Cosmo",
-    "suscriptores": "30300",
+    "suscriptores": "30400",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCTk0qWn_E-h6_k1wvu4vHUw"
   },
@@ -2131,7 +2131,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "SeptaGon7",
     "canalBuscado": "SeptaGon7 geometry dash",
-    "suscriptores": "28900",
+    "suscriptores": "29100",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCQlSmU0S52mAA8TT0t9Gqug"
   },
@@ -2208,7 +2208,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "00mikii",
     "canalBuscado": "00mikii",
-    "suscriptores": "25100",
+    "suscriptores": "25000",
     "origen": "Italia",
     "link": "https://www.youtube.com/channel/UCaWTig1drFzlnRzWbCYHxrA"
   },
@@ -2243,9 +2243,16 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Funny Game",
     "canalBuscado": "Funny Game geometry dash",
-    "suscriptores": "24900",
+    "suscriptores": "25000",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCBiWTvebk86CZg7HS29lkoQ"
+  },
+  {
+    "nombreCanal": "RobTopStreams",
+    "canalBuscado": "RobTopStreams geometry dash",
+    "suscriptores": "24300",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UC0te4KX5Og6XHHX7PTkCOAw"
   },
   {
     "nombreCanal": "AzureTurk",
@@ -2255,11 +2262,11 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UC5S8OKByWsIxaLoPLv9iK0A"
   },
   {
-    "nombreCanal": "RobTopStreams",
-    "canalBuscado": "RobTopStreams geometry dash",
-    "suscriptores": "24200",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UC0te4KX5Og6XHHX7PTkCOAw"
+    "nombreCanal": "Hema [GD]",
+    "canalBuscado": "Hema [GD] geometry dash",
+    "suscriptores": "24000",
+    "origen": "Alemania",
+    "link": "https://www.youtube.com/channel/UCQ9v-7CUHILjput1TyW_-Pg"
   },
   {
     "nombreCanal": "Quiken",
@@ -2267,13 +2274,6 @@ const CANALES_INDEX = [
     "suscriptores": "23900",
     "origen": "Portugal",
     "link": "https://www.youtube.com/channel/UC4sPu3N7Q1e9J9hyASQdXOw"
-  },
-  {
-    "nombreCanal": "Hema [GD]",
-    "canalBuscado": "Hema [GD] geometry dash",
-    "suscriptores": "23900",
-    "origen": "Alemania",
-    "link": "https://www.youtube.com/channel/UCQ9v-7CUHILjput1TyW_-Pg"
   },
   {
     "nombreCanal": "Ale321Sp",
@@ -2285,14 +2285,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Incidius",
     "canalBuscado": "Incidius geometry dash",
-    "suscriptores": "23800",
+    "suscriptores": "23900",
     "origen": "Reino Unido",
     "link": "https://www.youtube.com/channel/UCDcjUrk-GCwJW9qXRKcHGeg"
   },
   {
     "nombreCanal": "Ausk",
     "canalBuscado": "Ausk geometry dash",
-    "suscriptores": "23600",
+    "suscriptores": "23700",
     "origen": "Brasil",
     "link": "https://www.youtube.com/channel/UCRbHwfh_BlMUfTZOvquDuRA"
   },
@@ -2313,7 +2313,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "RetroAdvance64",
     "canalBuscado": "RetroAdvance64 geometry dash",
-    "suscriptores": "23400",
+    "suscriptores": "23500",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCAc5KwdpIg9m2mfO6TPQRbQ"
   },
@@ -2332,18 +2332,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCGvi0JclGXc4Ew88Y8DXGGg"
   },
   {
+    "nombreCanal": "PersonHuman42",
+    "canalBuscado": "PersonHuman42 geometry dash",
+    "suscriptores": "22400",
+    "origen": "Australia",
+    "link": "https://www.youtube.com/channel/UCeutkTx6FkJXjGj5JVFr0lQ"
+  },
+  {
     "nombreCanal": "ZeroSR",
     "canalBuscado": "ZeroSR geometry dash",
     "suscriptores": "22300",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCPB2BLDq40zie5w63l7X-Xw"
-  },
-  {
-    "nombreCanal": "PersonHuman42",
-    "canalBuscado": "PersonHuman42 geometry dash",
-    "suscriptores": "22300",
-    "origen": "Australia",
-    "link": "https://www.youtube.com/channel/UCeutkTx6FkJXjGj5JVFr0lQ"
   },
   {
     "nombreCanal": "Xaro",
@@ -2355,7 +2355,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Toph Talks",
     "canalBuscado": "Toph geometry dash",
-    "suscriptores": "21900",
+    "suscriptores": "22100",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCeqWHvZm9wKOkD8yoEUOBbQ"
   },
@@ -2369,7 +2369,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Wulzy Clips",
     "canalBuscado": "Wulzy Clips",
-    "suscriptores": "20900",
+    "suscriptores": "21000",
     "origen": "Reino Unido",
     "link": "https://www.youtube.com/channel/UCKZNGcPT4x4KgbQIaRjiFFg"
   },
@@ -2381,18 +2381,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCxYliOd2aV6iZuc5wuG9QxA"
   },
   {
+    "nombreCanal": "Triple Spike",
+    "canalBuscado": "triple spike geometry dash",
+    "suscriptores": "20400",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCh4lYtkBjfE7nllX9XPwh5w"
+  },
+  {
     "nombreCanal": "Lopo YT",
     "canalBuscado": "LopoYT geometry dash",
     "suscriptores": "20300",
     "origen": "España",
     "link": "https://www.youtube.com/channel/UCvTfbX0G2jmW4IZDapNwUWw"
-  },
-  {
-    "nombreCanal": "Triple Spike",
-    "canalBuscado": "triple spike geometry dash",
-    "suscriptores": "20100",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCh4lYtkBjfE7nllX9XPwh5w"
   },
   {
     "nombreCanal": "Congregation Jumpscares",
@@ -2407,6 +2407,13 @@ const CANALES_INDEX = [
     "suscriptores": "20000",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCsuPwNC-TeiOodwzQFQ8pZw"
+  },
+  {
+    "nombreCanal": "BastianShyGuy",
+    "canalBuscado": "BastianShyGuy geometry dash",
+    "suscriptores": "20000",
+    "origen": "Chile",
+    "link": "https://www.youtube.com/channel/UCuJkp2JcOyzzGVhFjXpfYWA"
   },
   {
     "nombreCanal": "swiborg",
@@ -2481,9 +2488,16 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Dragun YT",
     "canalBuscado": "Dragun YT geometry dash",
-    "suscriptores": "18300",
+    "suscriptores": "18400",
     "origen": "Colombia",
     "link": "https://www.youtube.com/channel/UC3YW3kaXc6iSXpxyAPBXgJw"
+  },
+  {
+    "nombreCanal": "Miguet",
+    "canalBuscado": "Miguet",
+    "suscriptores": "18300",
+    "origen": "Mexico",
+    "link": "https://www.youtube.com/channel/UC2qaV6lM7ab2yDp0NBeNoMg"
   },
   {
     "nombreCanal": "Sh4rky GD",
@@ -2493,25 +2507,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCVpcbRN-RfEmX8HqYRwK4lg"
   },
   {
-    "nombreCanal": "Miguet",
-    "canalBuscado": "Miguet",
-    "suscriptores": "18100",
-    "origen": "Mexico",
-    "link": "https://www.youtube.com/channel/UC2qaV6lM7ab2yDp0NBeNoMg"
+    "nombreCanal": "[cherry] team",
+    "canalBuscado": "[cherry] team geometry dash",
+    "suscriptores": "17700",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCsj2rvnNe5wNSXU9CUcd3CA"
   },
   {
     "nombreCanal": "GirlyAle02",
     "canalBuscado": "GirlyAle02",
-    "suscriptores": "17500",
+    "suscriptores": "17600",
     "origen": "Italia",
     "link": "https://www.youtube.com/channel/UCRZnx0aV1hPxR4iqXSjKxXQ"
-  },
-  {
-    "nombreCanal": "[cherry] team",
-    "canalBuscado": "[cherry] team geometry dash",
-    "suscriptores": "17500",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCsj2rvnNe5wNSXU9CUcd3CA"
   },
   {
     "nombreCanal": "Cvolton",
@@ -2530,7 +2537,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Josradu",
     "canalBuscado": "josradu geometry dash",
-    "suscriptores": "17100",
+    "suscriptores": "17200",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCLymDgT5ahQeWk7yXt-nJWQ"
   },
@@ -2540,13 +2547,6 @@ const CANALES_INDEX = [
     "suscriptores": "17000",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCDPA428FRHXUp4qZVnfpCYQ"
-  },
-  {
-    "nombreCanal": "BastianShyGuy",
-    "canalBuscado": "BastianShyGuy geometry dash",
-    "suscriptores": "16800",
-    "origen": "Chile",
-    "link": "https://www.youtube.com/channel/UCuJkp2JcOyzzGVhFjXpfYWA"
   },
   {
     "nombreCanal": "WHErwin",
@@ -2572,16 +2572,23 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Darwin GD",
     "canalBuscado": "Darwin GD geometry dash",
-    "suscriptores": "16300",
+    "suscriptores": "16400",
     "origen": "Francia",
     "link": "https://www.youtube.com/channel/UCbYrDB-hRUFOAlv50zqym0Q"
   },
   {
     "nombreCanal": "Thnnder",
     "canalBuscado": "Thnnder geometry dash",
-    "suscriptores": "15700",
+    "suscriptores": "16100",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCDY5anyRwqQ6aSopLh0wl0A"
+  },
+  {
+    "nombreCanal": "Kappaterry",
+    "canalBuscado": "Kappaterry geometry dash",
+    "suscriptores": "15700",
+    "origen": "Chile",
+    "link": "https://www.youtube.com/channel/UC2LUneH5qB0aEfAOLzX-6LA"
   },
   {
     "nombreCanal": "Abdieldevil",
@@ -2589,13 +2596,6 @@ const CANALES_INDEX = [
     "suscriptores": "15600",
     "origen": "Perú",
     "link": "https://www.youtube.com/channel/UCP5wegfefOjiu1vqe6MCBIw"
-  },
-  {
-    "nombreCanal": "Kappaterry",
-    "canalBuscado": "Kappaterry geometry dash",
-    "suscriptores": "15600",
-    "origen": "Chile",
-    "link": "https://www.youtube.com/channel/UC2LUneH5qB0aEfAOLzX-6LA"
   },
   {
     "nombreCanal": "Yossarian",
@@ -2647,6 +2647,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UC2Vs_18mBfgo-4nw5cU0x3w"
   },
   {
+    "nombreCanal": "para",
+    "canalBuscado": "para geometry dash",
+    "suscriptores": "14500",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCB4j7yuVZyUnPmCxNLg4sEA"
+  },
+  {
     "nombreCanal": "MetaManZ [GD]",
     "canalBuscado": "MetaManZ [GD]",
     "suscriptores": "14400",
@@ -2656,16 +2663,9 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "LISP",
     "canalBuscado": "Lisp geometry dash",
-    "suscriptores": "14400",
+    "suscriptores": "14300",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCXG_D4m6Y6NrvM17NinmXzA"
-  },
-  {
-    "nombreCanal": "para",
-    "canalBuscado": "para geometry dash",
-    "suscriptores": "14400",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCB4j7yuVZyUnPmCxNLg4sEA"
   },
   {
     "nombreCanal": "Retro",
@@ -2717,6 +2717,20 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UC72Ceml55mVisJNEByLBHPA"
   },
   {
+    "nombreCanal": "LennyCreator",
+    "canalBuscado": "LennyCreator geometry dash",
+    "suscriptores": "13600",
+    "origen": "Chile",
+    "link": "https://www.youtube.com/channel/UCbPVFFZrYwTu_2LH3PtQ8-w"
+  },
+  {
+    "nombreCanal": "Jellythecoolestguy",
+    "canalBuscado": "jellythecoolestguy geometry dash",
+    "suscriptores": "13600",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCWp0fvoqI6xbLcCWhLf_eqQ"
+  },
+  {
     "nombreCanal": "MattTacc",
     "canalBuscado": "MattTacc geometry dash",
     "suscriptores": "13500",
@@ -2731,20 +2745,6 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCntxVZ0A6Llt9Ih4O_Xth-A"
   },
   {
-    "nombreCanal": "LennyCreator",
-    "canalBuscado": "LennyCreator geometry dash",
-    "suscriptores": "13500",
-    "origen": "Chile",
-    "link": "https://www.youtube.com/channel/UCbPVFFZrYwTu_2LH3PtQ8-w"
-  },
-  {
-    "nombreCanal": "Jellythecoolestguy",
-    "canalBuscado": "jellythecoolestguy geometry dash",
-    "suscriptores": "13500",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCWp0fvoqI6xbLcCWhLf_eqQ"
-  },
-  {
     "nombreCanal": "YunHaSeu",
     "canalBuscado": "YunHaSeu geometry dash",
     "suscriptores": "13400",
@@ -2754,14 +2754,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Newly Rated Extremes",
     "canalBuscado": "Newly Rated Extremes",
-    "suscriptores": "13200",
+    "suscriptores": "13400",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UClz5PjabyNVXnb0UsoQn0cw"
   },
   {
     "nombreCanal": "neigefeu",
     "canalBuscado": "neigefeu geometry dash",
-    "suscriptores": "12800",
+    "suscriptores": "12900",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCQfM_kpJ0MxS1YhZg7C96uw"
   },
@@ -2773,6 +2773,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCQrZ_0TT6ZnFULTmLJ7CBoQ"
   },
   {
+    "nombreCanal": "nikrodox",
+    "canalBuscado": "nikrodox geometry dash",
+    "suscriptores": "12600",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UCRIF6A2AXrdmSqjmuQclGjw"
+  },
+  {
     "nombreCanal": "Findexi",
     "canalBuscado": "Findexi geometry dash",
     "suscriptores": "12500",
@@ -2780,25 +2787,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UC7pE-Lfx8hVaLSfkbFZBbRg"
   },
   {
-    "nombreCanal": "nikrodox",
-    "canalBuscado": "nikrodox geometry dash",
+    "nombreCanal": "Knarf GD",
+    "canalBuscado": "Knarf GD",
     "suscriptores": "12500",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UCRIF6A2AXrdmSqjmuQclGjw"
+    "origen": "Perú",
+    "link": "https://www.youtube.com/channel/UCM0O-YInD_mAjoKe4YBhZNQ"
   },
   {
     "nombreCanal": "Optical",
     "canalBuscado": "Optical geometry dash",
-    "suscriptores": "12400",
+    "suscriptores": "12300",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCqjJKiBwfD37sC6E1bIyTtg"
-  },
-  {
-    "nombreCanal": "Knarf GD",
-    "canalBuscado": "Knarf GD",
-    "suscriptores": "12400",
-    "origen": "Perú",
-    "link": "https://www.youtube.com/channel/UCM0O-YInD_mAjoKe4YBhZNQ"
   },
   {
     "nombreCanal": "KugelBlitZ",
@@ -2850,6 +2850,13 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCHX_q2VZQgMlVO0fX4akOuw"
   },
   {
+    "nombreCanal": "Br🫧k",
+    "canalBuscado": "brook geometry dash",
+    "suscriptores": "11600",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCeG6GI7rjznqW2UDNRjCzEw"
+  },
+  {
     "nombreCanal": "Lazors [GD]",
     "canalBuscado": "Lazors [GD] geometry dash",
     "suscriptores": "11500",
@@ -2887,9 +2894,16 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "sp1rma",
     "canalBuscado": "sp1rma gd",
-    "suscriptores": "11000",
+    "suscriptores": "11100",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCH1wE_yTNUViAZkjjbJmyLQ"
+  },
+  {
+    "nombreCanal": "Al3xXZ [GD]",
+    "canalBuscado": "Al3xXZ [GD]",
+    "suscriptores": "11100",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCf56OnJho2CiALms8oOIZ8w"
   },
   {
     "nombreCanal": "Alimicious",
@@ -2922,23 +2936,9 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Woopwoopwyatt",
     "canalBuscado": "Woopwoopwyatt geometry dash",
-    "suscriptores": "10800",
+    "suscriptores": "10900",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCx-6uYZtJXt-51ssIQ9Z4vA"
-  },
-  {
-    "nombreCanal": "Al3xXZ [GD]",
-    "canalBuscado": "Al3xXZ [GD]",
-    "suscriptores": "10800",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCf56OnJho2CiALms8oOIZ8w"
-  },
-  {
-    "nombreCanal": "PotatoBrother",
-    "canalBuscado": "PotatoBrother geometry dash",
-    "suscriptores": "10700",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCqojblZlKeVZXWXo4RNXxTg"
   },
   {
     "nombreCanal": "Dice88",
@@ -2946,6 +2946,13 @@ const CANALES_INDEX = [
     "suscriptores": "10700",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCOUjG0CPGM5aokZQ6_O1IVg"
+  },
+  {
+    "nombreCanal": "PotatoBrother",
+    "canalBuscado": "PotatoBrother geometry dash",
+    "suscriptores": "10600",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCqojblZlKeVZXWXo4RNXxTg"
   },
   {
     "nombreCanal": "Sklyvan",
@@ -2962,60 +2969,53 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCb7n5aVWnDjk_K9R8YwAupw"
   },
   {
-    "nombreCanal": "Lfritz",
-    "canalBuscado": "Lfritz geometry dash",
-    "suscriptores": "9930",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCAzDY0lNPy4UqqHz7F1YUvA"
-  },
-  {
     "nombreCanal": "alba",
     "canalBuscado": "alba geometry dash",
-    "suscriptores": "9890",
+    "suscriptores": "9940",
     "origen": "Argentina",
     "link": "https://www.youtube.com/channel/UCHw2YOZPcFAN_HkFdMNSWCw"
   },
   {
+    "nombreCanal": "Lfritz",
+    "canalBuscado": "Lfritz geometry dash",
+    "suscriptores": "9920",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCAzDY0lNPy4UqqHz7F1YUvA"
+  },
+  {
     "nombreCanal": "ZherGhaL",
     "canalBuscado": "ZherGhaL",
-    "suscriptores": "9820",
+    "suscriptores": "9830",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCn365_fEzwBXLx1POh6CJog"
   },
   {
     "nombreCanal": "Marckrulz",
     "canalBuscado": "Marckrulz geometry dash",
-    "suscriptores": "9700",
+    "suscriptores": "9740",
     "origen": "Chile",
     "link": "https://www.youtube.com/channel/UCN2CRtNLZ11_Jp5q8-0V8TA"
   },
   {
     "nombreCanal": "ivyteal",
     "canalBuscado": "ivyteal geometry dash",
-    "suscriptores": "9660",
+    "suscriptores": "9720",
     "origen": "Letonia",
     "link": "https://www.youtube.com/channel/UCt6szkEO6KqefIGuaWuhQsA"
   },
   {
-    "nombreCanal": "Fito",
-    "canalBuscado": "fito geometry dash",
-    "suscriptores": "9410",
-    "origen": "Argentina",
-    "link": "https://www.youtube.com/channel/UC1zjA5ee5nuCUwkU3OJZIcQ"
-  },
-  {
     "nombreCanal": "Exiled_Shade",
     "canalBuscado": "Exiled_Shade",
-    "suscriptores": "9390",
+    "suscriptores": "9540",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UC87TNiUNlvETNwFxRjyKHkw"
   },
   {
-    "nombreCanal": "Br🫧k",
-    "canalBuscado": "brook geometry dash",
-    "suscriptores": "9270",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCeG6GI7rjznqW2UDNRjCzEw"
+    "nombreCanal": "Fito",
+    "canalBuscado": "fito geometry dash",
+    "suscriptores": "9440",
+    "origen": "Argentina",
+    "link": "https://www.youtube.com/channel/UC1zjA5ee5nuCUwkU3OJZIcQ"
   },
   {
     "nombreCanal": "Charly BustaRamos",
@@ -3027,14 +3027,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "TopoKeki",
     "canalBuscado": "TopoKeki",
-    "suscriptores": "8810",
+    "suscriptores": "8800",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCDZidhMEFJozxO2ZcU9xqvA"
   },
   {
     "nombreCanal": "Chuchito Domin",
     "canalBuscado": "Chuchito Domin geometry dash",
-    "suscriptores": "8470",
+    "suscriptores": "8480",
     "origen": "Mexico",
     "link": "https://youtube.com/channel/UClbevhcOFtQB20ECUJXo_9w"
   },
@@ -3062,14 +3062,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Nacho21",
     "canalBuscado": "Nacho21 geometry dash",
-    "suscriptores": "7400",
+    "suscriptores": "7440",
     "origen": "Chile",
     "link": "https://www.youtube.com/channel/UC54u5iBmEvJmJxCI8OqaLvA"
   },
   {
     "nombreCanal": "pocke",
     "canalBuscado": "pocke geometry dash",
-    "suscriptores": "7350",
+    "suscriptores": "7360",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCeMnGYds0UhGl1lzFOnQ4Kg"
   },
@@ -3083,21 +3083,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "MinAY",
     "canalBuscado": "MinAY geometry dash",
-    "suscriptores": "7220",
+    "suscriptores": "7250",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCIwBxbrwKLWOpXz-y-0keIQ"
   },
   {
     "nombreCanal": "2dslayer",
     "canalBuscado": "2dslayer",
-    "suscriptores": "7070",
+    "suscriptores": "7080",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCtt8UHGdxRDkf8TRMlv8UIg"
   },
   {
     "nombreCanal": "DHaner",
     "canalBuscado": "DHaner geometry dash",
-    "suscriptores": "6980",
+    "suscriptores": "6990",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCjKt4Bk-8nXgID7OqZVKYLQ"
   },
@@ -3111,42 +3111,42 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Split72",
     "canalBuscado": "Split72 geometry dash",
-    "suscriptores": "6820",
+    "suscriptores": "6850",
     "origen": "",
     "link": "https://www.youtube.com/channel/UC_aaNaxD6fQPBqy04WiC6Ug"
   },
   {
     "nombreCanal": "Crystalgrinder",
     "canalBuscado": "Crystalgrinder geometry dash",
-    "suscriptores": "6790",
+    "suscriptores": "6780",
     "origen": "Finlandia",
     "link": "https://www.youtube.com/channel/UCGHPRhkItqHCONznnzg1lkg"
   },
   {
     "nombreCanal": "R3XX3R",
     "canalBuscado": "R3XX3R geometry dash",
-    "suscriptores": "6710",
+    "suscriptores": "6720",
     "origen": "Alemania",
     "link": "https://www.youtube.com/channel/UCQEztkUKGzTZTAVe9qyjsag"
   },
   {
     "nombreCanal": "Cinci",
     "canalBuscado": "Cinci (cinci gd)",
-    "suscriptores": "6630",
+    "suscriptores": "6640",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCZZN_4Yd62Jf1IBhDm2v7iw"
   },
   {
     "nombreCanal": "RompeReal",
     "canalBuscado": "RompeReal geometry dash",
-    "suscriptores": "6460",
+    "suscriptores": "6480",
     "origen": "",
     "link": "https://www.youtube.com/channel/UC9J5wWAgT_ioKlVVPTv_dfg"
   },
   {
     "nombreCanal": "GD Archives",
     "canalBuscado": "GD Archives",
-    "suscriptores": "6300",
+    "suscriptores": "6350",
     "origen": "",
     "link": "https://www.youtube.com/channel/UC7AyoTC9NJarSYleR1_ZwJw"
   },
@@ -3158,18 +3158,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCkuEL1nTZ4reRX-1iDMS3aw"
   },
   {
+    "nombreCanal": "ItzKiba",
+    "canalBuscado": "ItzKiba geometry dash",
+    "suscriptores": "5880",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCs1LGXskpwWxUt4vi7dYegw"
+  },
+  {
     "nombreCanal": "Koreaqwer",
     "canalBuscado": "Koreaqwer geometry dash",
     "suscriptores": "5870",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCKZscpGHZbvy7xba8tooxPQ"
-  },
-  {
-    "nombreCanal": "ItzKiba",
-    "canalBuscado": "ItzKiba geometry dash",
-    "suscriptores": "5870",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCs1LGXskpwWxUt4vi7dYegw"
   },
   {
     "nombreCanal": "장호영",
@@ -3181,7 +3181,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "German Iglesario",
     "canalBuscado": "German Iglesario (gerpowergd)",
-    "suscriptores": "5410",
+    "suscriptores": "5420",
     "origen": "Argentina",
     "link": "https://www.youtube.com/channel/UC4EjUDyy2UI2ulk00Kdu1lg"
   },
@@ -3216,7 +3216,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "SleyGD",
     "canalBuscado": "SleyGD",
-    "suscriptores": "4800",
+    "suscriptores": "4810",
     "origen": "Reino Unido",
     "link": "https://www.youtube.com/channel/UC9MdoRJ5buBUrSJdAnKuY6w"
   },
@@ -3230,14 +3230,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Chai4x",
     "canalBuscado": "Chai4x geometry dash",
-    "suscriptores": "4650",
+    "suscriptores": "4680",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCFC3w4iZUZVgsXoHSY2yH2A"
   },
   {
     "nombreCanal": "c0indude",
     "canalBuscado": "c0indude geometry dash",
-    "suscriptores": "4640",
+    "suscriptores": "4630",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCBCdn-Mn78BHVNpuywTXC5w"
   },
@@ -3251,21 +3251,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "SebasLopez",
     "canalBuscado": "SebasLopez geometry dash",
-    "suscriptores": "4430",
+    "suscriptores": "4440",
     "origen": "Perú",
     "link": "https://www.youtube.com/channel/UCfDr5vipLLtAW3JluqSgbJw"
   },
   {
     "nombreCanal": "spark",
     "canalBuscado": "spark geometry dash",
-    "suscriptores": "4420",
+    "suscriptores": "4430",
     "origen": "",
     "link": "https://www.youtube.com/channel/UC8elOWy3VPWgOKS7dAkqiTg"
   },
   {
     "nombreCanal": "Koopazu",
     "canalBuscado": "Koopazu geometry dash",
-    "suscriptores": "4350",
+    "suscriptores": "4360",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCQXV3b3NJhVRtYI6gPZJCGw"
   },
@@ -3293,14 +3293,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "nainteils",
     "canalBuscado": "nainteils geometry dash",
-    "suscriptores": "4160",
+    "suscriptores": "4170",
     "origen": "Chile",
     "link": "https://www.youtube.com/channel/UCdSSqI6Zvuh_sHCOZ95BRmw"
   },
   {
     "nombreCanal": "leandrojd",
     "canalBuscado": "leandrojd geometry dash",
-    "suscriptores": "4070",
+    "suscriptores": "4060",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCXE0cbc8zVED3STSj1JkEUg"
   },
@@ -3314,7 +3314,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "flash",
     "canalBuscado": "flash geometry dash",
-    "suscriptores": "3730",
+    "suscriptores": "3740",
     "origen": "Australia",
     "link": "https://www.youtube.com/channel/UC07FTtZBL8_lsusSdRzf71g"
   },
@@ -3324,6 +3324,13 @@ const CANALES_INDEX = [
     "suscriptores": "3660",
     "origen": "Indonesia",
     "link": "https://www.youtube.com/channel/UCYTnEBpwDwZgjUqVuBu7TaA"
+  },
+  {
+    "nombreCanal": "ZGD",
+    "canalBuscado": "zgd geometry dash",
+    "suscriptores": "3640",
+    "origen": "Irlanda",
+    "link": "https://www.youtube.com/channel/UCkMpdAXE8KJwz13qEEhGLUg"
   },
   {
     "nombreCanal": "BranSilver",
@@ -3347,25 +3354,18 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UC-9TeymPOMcqpOT1wKcUcQw"
   },
   {
-    "nombreCanal": "[GD] DangerKat",
-    "canalBuscado": "[GD] DangerKat",
-    "suscriptores": "3500",
-    "origen": "Mexico",
-    "link": "https://www.youtube.com/channel/UChiyZkmInzZ-pZJldUPEAcw"
-  },
-  {
-    "nombreCanal": "ZGD",
-    "canalBuscado": "zgd geometry dash",
-    "suscriptores": "3500",
-    "origen": "Irlanda",
-    "link": "https://www.youtube.com/channel/UCkMpdAXE8KJwz13qEEhGLUg"
-  },
-  {
     "nombreCanal": "RePePe",
     "canalBuscado": "repepe geometry dash",
-    "suscriptores": "3490",
+    "suscriptores": "3520",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCac6-yPQF-e7yRuR5wK0kBw"
+  },
+  {
+    "nombreCanal": "[GD] DangerKat",
+    "canalBuscado": "[GD] DangerKat",
+    "suscriptores": "3510",
+    "origen": "Mexico",
+    "link": "https://www.youtube.com/channel/UChiyZkmInzZ-pZJldUPEAcw"
   },
   {
     "nombreCanal": "FillipsMen",
@@ -3373,6 +3373,13 @@ const CANALES_INDEX = [
     "suscriptores": "3330",
     "origen": "Perú",
     "link": "https://www.youtube.com/channel/UChQ3Zp2yqEkfLqLPmYIWSjw"
+  },
+  {
+    "nombreCanal": "danisuki",
+    "canalBuscado": "danisuki geometry dash",
+    "suscriptores": "3300",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCy1pZt9hg8AlsN582bhv-Kg"
   },
   {
     "nombreCanal": "Nico99",
@@ -3398,16 +3405,9 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "dkitey",
     "canalBuscado": "dkitey geometry dash",
-    "suscriptores": "3160",
+    "suscriptores": "3170",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCVy850mh3GpX1Utm6pgxy1A"
-  },
-  {
-    "nombreCanal": "danisuki",
-    "canalBuscado": "danisuki geometry dash",
-    "suscriptores": "3160",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCy1pZt9hg8AlsN582bhv-Kg"
   },
   {
     "nombreCanal": "bunch",
@@ -3419,14 +3419,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "CHO10",
     "canalBuscado": "CHO10 geometry dash",
-    "suscriptores": "3070",
+    "suscriptores": "3100",
     "origen": "Corea del Sur",
     "link": "https://www.youtube.com/channel/UCJ4ivJeIL7oeDe_OCDKittg"
   },
   {
     "nombreCanal": "VictoryChaser",
     "canalBuscado": "VictoryChaser GD",
-    "suscriptores": "3030",
+    "suscriptores": "3020",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCg_86yNpI7Pl1FdjHSbesfA"
   },
@@ -3447,7 +3447,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "AleXins",
     "canalBuscado": "Alexins geometry dash",
-    "suscriptores": "2810",
+    "suscriptores": "2820",
     "origen": "",
     "link": "https://www.youtube.com/channel/UC5GCFDUxYcFA62AJ8q6NCJA"
   },
@@ -3475,9 +3475,16 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Debihan",
     "canalBuscado": "Debihan geometry dash",
-    "suscriptores": "2520",
+    "suscriptores": "2530",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCFz-kUGDg_6rPPn4DJoRGzg"
+  },
+  {
+    "nombreCanal": "robotchief",
+    "canalBuscado": "robotchief geometry dash",
+    "suscriptores": "2500",
+    "origen": "E.U.A",
+    "link": "https://www.youtube.com/channel/UChjtrKg8ZYu8s20oaZp5YSw"
   },
   {
     "nombreCanal": "Akvaz",
@@ -3487,30 +3494,23 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCkOcgW5UXtMtTUgLfpsDsXg"
   },
   {
-    "nombreCanal": "robotchief",
-    "canalBuscado": "robotchief geometry dash",
-    "suscriptores": "2470",
-    "origen": "E.U.A",
-    "link": "https://www.youtube.com/channel/UChjtrKg8ZYu8s20oaZp5YSw"
-  },
-  {
     "nombreCanal": "Avrae [GD]",
     "canalBuscado": "Avrae [GD]",
-    "suscriptores": "2400",
+    "suscriptores": "2460",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCmn0SSWfVrHIYpYrdpgH2Vw"
   },
   {
     "nombreCanal": "OmgRod",
     "canalBuscado": "omgrod",
-    "suscriptores": "2360",
+    "suscriptores": "2370",
     "origen": "Reino Unido",
     "link": "https://www.youtube.com/channel/UCeMHRPKYXlWYQKBCdD9LUZQ"
   },
   {
     "nombreCanal": "RolexStarGD",
     "canalBuscado": "RolexStarGD",
-    "suscriptores": "2290",
+    "suscriptores": "2370",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCVa1j8DLN61KfChrZ0wbCUg"
   },
@@ -3538,14 +3538,14 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "GoClash",
     "canalBuscado": "GoClash geometry dash",
-    "suscriptores": "2230",
+    "suscriptores": "2240",
     "origen": "Colombia",
     "link": "https://www.youtube.com/channel/UCBUPTeE3nFGQ6PQqU-pSlZw"
   },
   {
     "nombreCanal": "FerdeFunky",
     "canalBuscado": "FerdeFunky geometry dash",
-    "suscriptores": "2230",
+    "suscriptores": "2220",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCfOZ7H0SCNfcLZpsjnDLJIg"
   },
@@ -3599,18 +3599,25 @@ const CANALES_INDEX = [
     "link": "https://www.youtube.com/channel/UCI1TWTR6p3ELceUgz2kBT2A"
   },
   {
+    "nombreCanal": "chloechu",
+    "canalBuscado": "chloechu geometry dash",
+    "suscriptores": "1840",
+    "origen": "",
+    "link": "https://www.youtube.com/channel/UCUG-PyAp_cVQ4znD5vEyWdA"
+  },
+  {
     "nombreCanal": "💙 𝐈𝐭𝐬not𝐋𝐚𝐭 🔥",
     "canalBuscado": "ItsNotLat geometry dash",
-    "suscriptores": "1840",
+    "suscriptores": "1830",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCocSwT_TvG4_JeOwKo-RZgw"
   },
   {
-    "nombreCanal": "chloechu",
-    "canalBuscado": "chloechu geometry dash",
-    "suscriptores": "1830",
+    "nombreCanal": "vonic",
+    "canalBuscado": "vonic geometry dash",
+    "suscriptores": "1800",
     "origen": "",
-    "link": "https://www.youtube.com/channel/UCUG-PyAp_cVQ4znD5vEyWdA"
+    "link": "https://www.youtube.com/channel/UCcqpMmaDTT9R6M8FDDyRyxQ"
   },
   {
     "nombreCanal": "[GD] seannnn",
@@ -3618,13 +3625,6 @@ const CANALES_INDEX = [
     "suscriptores": "1780",
     "origen": "",
     "link": "https://www.youtube.com/channel/UC3j7q6y8RE4JC_4WmZn6TPQ"
-  },
-  {
-    "nombreCanal": "vonic",
-    "canalBuscado": "vonic geometry dash",
-    "suscriptores": "1780",
-    "origen": "",
-    "link": "https://www.youtube.com/channel/UCcqpMmaDTT9R6M8FDDyRyxQ"
   },
   {
     "nombreCanal": "PoweredByPie",
@@ -3636,7 +3636,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Wav",
     "canalBuscado": "Wav geometry dash",
-    "suscriptores": "1720",
+    "suscriptores": "1730",
     "origen": "Polonia",
     "link": "https://www.youtube.com/channel/UCqMWOMdPfMp4-9YyuzSEiWg"
   },
@@ -3664,7 +3664,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Adriam71",
     "canalBuscado": "Adriam71 geometry dash",
-    "suscriptores": "1690",
+    "suscriptores": "1700",
     "origen": "Nicaragua",
     "link": "https://www.youtube.com/channel/UCY_nr4JU-QMfkh8GlNOtcFg"
   },
@@ -3685,7 +3685,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "PAHC",
     "canalBuscado": "PAHC geometry dash",
-    "suscriptores": "1590",
+    "suscriptores": "1600",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCgxBrfYat0s3SStGtGI1jyw"
   },
@@ -3699,9 +3699,16 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "GD Slashomi",
     "canalBuscado": "GD Slashomi geometry dash",
-    "suscriptores": "1520",
+    "suscriptores": "1530",
     "origen": "Mexico",
     "link": "https://www.youtube.com/channel/UCZJsul7QMwu9spuvxsvOZdA"
+  },
+  {
+    "nombreCanal": "orots",
+    "canalBuscado": "orots geometry dash",
+    "suscriptores": "1460",
+    "origen": "Polonia",
+    "link": "https://www.youtube.com/channel/UC1PvxKAvP2DJqZhX5BaV8oQ"
   },
   {
     "nombreCanal": "ItzMezzo",
@@ -3709,13 +3716,6 @@ const CANALES_INDEX = [
     "suscriptores": "1450",
     "origen": "Polonia",
     "link": "https://www.youtube.com/channel/UCSq6BhIm2k48pzD7uoUZayA"
-  },
-  {
-    "nombreCanal": "orots",
-    "canalBuscado": "orots geometry dash",
-    "suscriptores": "1450",
-    "origen": "Polonia",
-    "link": "https://www.youtube.com/channel/UC1PvxKAvP2DJqZhX5BaV8oQ"
   },
   {
     "nombreCanal": "Optation",
@@ -3727,7 +3727,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "ClingingBog",
     "canalBuscado": "ClingingBog geometry dash",
-    "suscriptores": "1430",
+    "suscriptores": "1440",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UClJxJwnL1n8ojMel4ibBFsA"
   },
@@ -3741,7 +3741,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Antedrifter",
     "canalBuscado": "Antedrifter geometry dash",
-    "suscriptores": "1160",
+    "suscriptores": "1170",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCAQrn4HVSOrmWiqPsLfzfZg"
   },
@@ -3776,7 +3776,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Fofii",
     "canalBuscado": "Fofii geometry dash",
-    "suscriptores": "942",
+    "suscriptores": "946",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCSbHdt_EMeznvoHyJhCPlPQ"
   },
@@ -3790,7 +3790,7 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "kreno",
     "canalBuscado": "kreno geometry dash",
-    "suscriptores": "859",
+    "suscriptores": "868",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCcJXFLEcktPpB20PNt7IKJA"
   },
@@ -3811,21 +3811,21 @@ const CANALES_INDEX = [
   {
     "nombreCanal": "Pica ~ MrBassi",
     "canalBuscado": "Pica ~ MrBassi geometry dash",
-    "suscriptores": "558",
+    "suscriptores": "557",
     "origen": "Túnez",
     "link": "https://www.youtube.com/channel/UCvStVNWVfDCN1tipRJIVJvw"
   },
   {
     "nombreCanal": "Makiatto2000",
     "canalBuscado": "Makiatto2000",
-    "suscriptores": "547",
+    "suscriptores": "548",
     "origen": "",
     "link": "https://www.youtube.com/channel/UCA6GO6RYUn5MY9lplGZ1ENw"
   },
   {
     "nombreCanal": "BlueBlock6",
     "canalBuscado": "BlueBlock6",
-    "suscriptores": "173",
+    "suscriptores": "176",
     "origen": "E.U.A",
     "link": "https://www.youtube.com/channel/UCxN9IJcwCTFu8_ZLcnBUeoQ"
   },
